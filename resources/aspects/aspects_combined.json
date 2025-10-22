@@ -1,0 +1,6057 @@
+{
+  "sword": {
+    "name": "Sword",
+    "description": "Master of the blade",
+    "attributes": [
+      "strength",
+      "agility",
+      "perception"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Slash",
+        "type": "swift",
+        "description": "Swift piercing attack. Low cooldown melee strike.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 120,
+        "cost": {
+          "stamina": 15
+        }
+      },
+      "strong": {
+        "name": "Power Strike",
+        "type": "strong",
+        "description": "Devastating overhead blow that deals massive physical damage.",
+        "damage_multiplier": 2.5,
+        "cooldown": 4.0,
+        "range": 120,
+        "cost": {
+          "stamina": 35
+        }
+      },
+      "defensive": {
+        "name": "Parry",
+        "type": "defensive",
+        "description": "Deflect incoming attacks and riposte for reduced damage.",
+        "damage_multiplier": 0.5,
+        "cooldown": 2.0,
+        "range": 100,
+        "cost": {
+          "stamina": 20
+        }
+      },
+      "movement": {
+        "name": "Blade Dash",
+        "type": "movement",
+        "description": "Dash forward with blade extended, striking enemies in path.",
+        "damage_multiplier": 1.5,
+        "cooldown": 3.0,
+        "range": 200,
+        "cost": {
+          "stamina": 25
+        }
+      },
+      "aura": {
+        "name": "Blade Mastery",
+        "type": "aura",
+        "description": "Passive aura that enhances piercing damage for you and nearby allies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "synergy": {
+        "name": "Riposte",
+        "type": "synergy",
+        "description": "Counter-attack after successful parry with enhanced damage.",
+        "damage_multiplier": 2.0,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "stamina": 30
+        }
+      },
+      "affliction": {
+        "name": "Bleeding Edge",
+        "type": "affliction",
+        "description": "Inflict bleeding wound that deals damage over multiple turns.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 120,
+        "cost": {
+          "stamina": 40
+        }
+      },
+      "summoning": {
+        "name": "Spectral Blade",
+        "type": "summoning",
+        "description": "Summon floating blade companion that attacks independently.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "transformation": {
+        "name": "Blade Form",
+        "type": "transformation",
+        "description": "Transform into living weapon, gaining damage and armor.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 150,
+        "cost": {
+          "mana": 60,
+          "stamina": 40
+        }
+      },
+      "ultimate": {
+        "name": "Thousand Cuts",
+        "type": "ultimate",
+        "description": "Unleash devastating flurry of strikes against all nearby foes.",
+        "damage_multiplier": 4.0,
+        "cooldown": 10.0,
+        "range": 120,
+        "cost": {
+          "stamina": 100
+        }
+      }
+    }
+  },
+  "shield": {
+    "name": "Shield",
+    "description": "Ultimate defender and protector",
+    "attributes": [
+      "strength",
+      "endurance",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Swift Block",
+        "type": "swift",
+        "description": "Quick defensive maneuver that reduces incoming damage.",
+        "damage_multiplier": 0.8,
+        "cooldown": 1.0,
+        "range": 90,
+        "cost": {
+          "stamina": 12
+        }
+      },
+      "strong": {
+        "name": "Shield Bash",
+        "type": "strong",
+        "description": "Powerful bash that deals damage and can stun enemies.",
+        "damage_multiplier": 2.3,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 38
+        }
+      },
+      "defensive": {
+        "name": "Fortress Stance",
+        "type": "defensive",
+        "description": "Plant shield and gain massive damage reduction for duration.",
+        "damage_multiplier": 0.3,
+        "cooldown": 3.0,
+        "range": 80,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "movement": {
+        "name": "Shield Charge",
+        "type": "movement",
+        "description": "Rush forward with shield raised, knocking back enemies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 3.0,
+        "range": 170,
+        "cost": {
+          "stamina": 26
+        }
+      },
+      "aura": {
+        "name": "Protective Aura",
+        "type": "aura",
+        "description": "Emanate protection that reduces damage to nearby allies.",
+        "damage_multiplier": 1.1,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "synergy": {
+        "name": "Guardian Bond",
+        "type": "synergy",
+        "description": "Link with ally to share damage and defensive bonuses.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 150,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "affliction": {
+        "name": "Crush Guard",
+        "type": "affliction",
+        "description": "Break enemy defenses, reducing their armor for several turns.",
+        "damage_multiplier": 1.0,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 35
+        }
+      },
+      "summoning": {
+        "name": "Guardian Spirit",
+        "type": "summoning",
+        "description": "Summon protective spirit that intercepts attacks for allies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 55
+        }
+      },
+      "transformation": {
+        "name": "Bulwark Form",
+        "type": "transformation",
+        "description": "Transform into immovable fortress with massive defense.",
+        "damage_multiplier": 1.8,
+        "cooldown": 8.0,
+        "range": 120,
+        "cost": {
+          "mana": 65,
+          "stamina": 35
+        }
+      },
+      "ultimate": {
+        "name": "Unbreakable",
+        "type": "ultimate",
+        "description": "Become immune to damage and taunt all enemies to attack you.",
+        "damage_multiplier": 3.5,
+        "cooldown": 10.0,
+        "range": 250,
+        "cost": {
+          "stamina": 95
+        }
+      }
+    }
+  },
+  "axe": {
+    "name": "Axe",
+    "description": "Brutal cleaving power",
+    "attributes": [
+      "strength",
+      "endurance",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Chop",
+        "type": "swift",
+        "description": "Fast overhead strike with good damage.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 110,
+        "cost": {
+          "stamina": 16
+        }
+      },
+      "strong": {
+        "name": "Cleave",
+        "type": "strong",
+        "description": "Split multiple enemies with single devastating swing.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 110,
+        "cost": {
+          "stamina": 40
+        }
+      },
+      "defensive": {
+        "name": "Deflect",
+        "type": "defensive",
+        "description": "Use axe head to parry attacks with counterattack.",
+        "damage_multiplier": 0.6,
+        "cooldown": 2.5,
+        "range": 100,
+        "cost": {
+          "stamina": 22
+        }
+      },
+      "movement": {
+        "name": "Whirlwind",
+        "type": "movement",
+        "description": "Spin rapidly through enemies, hitting all in path.",
+        "damage_multiplier": 1.7,
+        "cooldown": 3.0,
+        "range": 150,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "aura": {
+        "name": "Intimidating Presence",
+        "type": "aura",
+        "description": "Your ferocity reduces enemy damage output and morale.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 170,
+        "cost": {
+          "mana": 22
+        }
+      },
+      "synergy": {
+        "name": "Rending Strike",
+        "type": "synergy",
+        "description": "Amplify physical damage and break through armor.",
+        "damage_multiplier": 2.1,
+        "cooldown": 3.0,
+        "range": 110,
+        "cost": {
+          "stamina": 35
+        }
+      },
+      "affliction": {
+        "name": "Deep Wounds",
+        "type": "affliction",
+        "description": "Inflict grievous bleeding that worsens each turn.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 110,
+        "cost": {
+          "stamina": 42
+        }
+      },
+      "summoning": {
+        "name": "Berserker Spirit",
+        "type": "summoning",
+        "description": "Summon furious warrior that grows stronger when wounded.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 62
+        }
+      },
+      "transformation": {
+        "name": "Berserker Form",
+        "type": "transformation",
+        "description": "Enter rage state with increased damage but reduced defense.",
+        "damage_multiplier": 2.4,
+        "cooldown": 8.0,
+        "range": 140,
+        "cost": {
+          "stamina": 60
+        }
+      },
+      "ultimate": {
+        "name": "Execution",
+        "type": "ultimate",
+        "description": "Massive overhead strike that deals extreme damage to single target.",
+        "damage_multiplier": 4.8,
+        "cooldown": 10.0,
+        "range": 120,
+        "cost": {
+          "stamina": 110
+        }
+      }
+    }
+  },
+  "hammer": {
+    "name": "Hammer",
+    "description": "Crushing force",
+    "attributes": [
+      "strength",
+      "endurance",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Strike",
+        "type": "swift",
+        "description": "Fast hammer blow with stunning chance.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 100,
+        "cost": {
+          "stamina": 15
+        }
+      },
+      "strong": {
+        "name": "Earthshatter",
+        "type": "strong",
+        "description": "Slam ground creating shockwave that hits all nearby.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 120,
+        "cost": {
+          "stamina": 42
+        }
+      },
+      "defensive": {
+        "name": "Iron Stance",
+        "type": "defensive",
+        "description": "Plant feet and resist knockback while gaining armor.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 90,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "movement": {
+        "name": "Leap Slam",
+        "type": "movement",
+        "description": "Jump and crash down with hammer at location.",
+        "damage_multiplier": 1.8,
+        "cooldown": 3.0,
+        "range": 160,
+        "cost": {
+          "stamina": 32
+        }
+      },
+      "aura": {
+        "name": "Crushing Presence",
+        "type": "aura",
+        "description": "Allies gain armor penetration on attacks near you.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 170,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "synergy": {
+        "name": "Shatter Armor",
+        "type": "synergy",
+        "description": "Break enemy armor permanently reducing their defense.",
+        "damage_multiplier": 1.9,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 38
+        }
+      },
+      "affliction": {
+        "name": "Concussion",
+        "type": "affliction",
+        "description": "Stun and disorient enemy, reducing accuracy for turns.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 40
+        }
+      },
+      "summoning": {
+        "name": "Earth Guardian",
+        "type": "summoning",
+        "description": "Summon stone construct with massive health and crushing attacks.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 130,
+        "cost": {
+          "mana": 64
+        }
+      },
+      "transformation": {
+        "name": "Titan Form",
+        "type": "transformation",
+        "description": "Grow to massive size with increased strength and reach.",
+        "damage_multiplier": 2.5,
+        "cooldown": 8.0,
+        "range": 140,
+        "cost": {
+          "mana": 70,
+          "stamina": 45
+        }
+      },
+      "ultimate": {
+        "name": "Judgment",
+        "type": "ultimate",
+        "description": "Bring hammer down with divine force, devastating all nearby.",
+        "damage_multiplier": 4.7,
+        "cooldown": 10.0,
+        "range": 200,
+        "cost": {
+          "stamina": 115
+        }
+      }
+    }
+  },
+  "dagger": {
+    "name": "Dagger",
+    "description": "Strike from shadows",
+    "attributes": [
+      "agility",
+      "perception",
+      "intelligence"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Stab",
+        "type": "swift",
+        "description": "Rapid thrust with high critical chance.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 90,
+        "cost": {
+          "stamina": 14
+        }
+      },
+      "strong": {
+        "name": "Assassinate",
+        "type": "strong",
+        "description": "Lethal strike that deals massive damage from behind.",
+        "damage_multiplier": 2.8,
+        "cooldown": 4.0,
+        "range": 90,
+        "cost": {
+          "stamina": 38
+        }
+      },
+      "defensive": {
+        "name": "Shadow Step",
+        "type": "defensive",
+        "description": "Dodge into shadows to avoid attacks temporarily.",
+        "damage_multiplier": 0.3,
+        "cooldown": 2.0,
+        "range": 110,
+        "cost": {
+          "stamina": 24
+        }
+      },
+      "movement": {
+        "name": "Backstab Rush",
+        "type": "movement",
+        "description": "Dash behind enemy for bonus damage position.",
+        "damage_multiplier": 1.6,
+        "cooldown": 3.0,
+        "range": 150,
+        "cost": {
+          "stamina": 27
+        }
+      },
+      "aura": {
+        "name": "Silent Killer",
+        "type": "aura",
+        "description": "Increase critical damage for you and nearby rogues.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 160,
+        "cost": {
+          "mana": 23
+        }
+      },
+      "synergy": {
+        "name": "Expose Weakness",
+        "type": "synergy",
+        "description": "Mark vital points on enemy for increased ally damage.",
+        "damage_multiplier": 1.5,
+        "cooldown": 3.0,
+        "range": 100,
+        "cost": {
+          "stamina": 30
+        }
+      },
+      "affliction": {
+        "name": "Poison Blade",
+        "type": "affliction",
+        "description": "Coat blade with toxin that deals damage over multiple turns.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 90,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "summoning": {
+        "name": "Shadow Clone",
+        "type": "summoning",
+        "description": "Create dark copy that mimics your attacks.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 130,
+        "cost": {
+          "mana": 58
+        }
+      },
+      "transformation": {
+        "name": "Shadow Form",
+        "type": "transformation",
+        "description": "Merge with darkness for stealth and bonus backstab damage.",
+        "damage_multiplier": 2.2,
+        "cooldown": 7.0,
+        "range": 140,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "ultimate": {
+        "name": "Death Mark",
+        "type": "ultimate",
+        "description": "Mark enemy for death, all attacks against them become critical.",
+        "damage_multiplier": 4.2,
+        "cooldown": 10.0,
+        "range": 200,
+        "cost": {
+          "mana": 115
+        }
+      }
+    }
+  },
+  "bow": {
+    "name": "Bow",
+    "description": "Master archer",
+    "attributes": [
+      "agility",
+      "perception",
+      "strength"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Shot",
+        "type": "swift",
+        "description": "Rapid arrow with good accuracy at range.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 280,
+        "cost": {
+          "stamina": 16
+        }
+      },
+      "strong": {
+        "name": "Power Shot",
+        "type": "strong",
+        "description": "Charged arrow that pierces through multiple enemies.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 300,
+        "cost": {
+          "stamina": 40
+        }
+      },
+      "defensive": {
+        "name": "Evasive Shot",
+        "type": "defensive",
+        "description": "Backflip while firing to create distance.",
+        "damage_multiplier": 0.9,
+        "cooldown": 2.5,
+        "range": 220,
+        "cost": {
+          "stamina": 26
+        }
+      },
+      "movement": {
+        "name": "Leap Shot",
+        "type": "movement",
+        "description": "Jump to high vantage while firing arrow down.",
+        "damage_multiplier": 1.3,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "aura": {
+        "name": "Hunter's Mark",
+        "type": "aura",
+        "description": "Mark targets in area for increased ranged damage from allies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 250,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "synergy": {
+        "name": "Volley",
+        "type": "synergy",
+        "description": "Fire multiple arrows that rain down on area.",
+        "damage_multiplier": 1.8,
+        "cooldown": 3.0,
+        "range": 260,
+        "cost": {
+          "stamina": 36
+        }
+      },
+      "affliction": {
+        "name": "Crippling Shot",
+        "type": "affliction",
+        "description": "Arrow that slows and reduces enemy movement speed.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 280,
+        "cost": {
+          "stamina": 38
+        }
+      },
+      "summoning": {
+        "name": "Spirit Hawk",
+        "type": "summoning",
+        "description": "Summon hawk companion that spots and harries enemies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 6.0,
+        "range": 200,
+        "cost": {
+          "mana": 56
+        }
+      },
+      "transformation": {
+        "name": "Eagle Eye",
+        "type": "transformation",
+        "description": "Enhance perception and gain perfect accuracy for duration.",
+        "damage_multiplier": 2.0,
+        "cooldown": 7.0,
+        "range": 320,
+        "cost": {
+          "mana": 65
+        }
+      },
+      "ultimate": {
+        "name": "Arrow Storm",
+        "type": "ultimate",
+        "description": "Unleash barrage of arrows covering entire battlefield.",
+        "damage_multiplier": 4.1,
+        "cooldown": 10.0,
+        "range": 350,
+        "cost": {
+          "stamina": 105
+        }
+      }
+    }
+  },
+  "staff": {
+    "name": "Staff",
+    "description": "Arcane mastery",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Arcane Bolt",
+        "type": "swift",
+        "description": "Quick magical projectile with good range.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 240,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Meteor",
+        "type": "strong",
+        "description": "Call flaming rock from sky to crush enemies in area.",
+        "damage_multiplier": 2.8,
+        "cooldown": 4.0,
+        "range": 280,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Mana Shield",
+        "type": "defensive",
+        "description": "Use mana as temporary shield that absorbs damage.",
+        "damage_multiplier": 0.4,
+        "cooldown": 2.5,
+        "range": 130,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "movement": {
+        "name": "Blink",
+        "type": "movement",
+        "description": "Instantly teleport to targeted location.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 200,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "aura": {
+        "name": "Arcane Intellect",
+        "type": "aura",
+        "description": "Boost magical damage and mana regeneration for allies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "synergy": {
+        "name": "Spell Weave",
+        "type": "synergy",
+        "description": "Combine with other magical effects for amplified results.",
+        "damage_multiplier": 1.7,
+        "cooldown": 3.0,
+        "range": 220,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "affliction": {
+        "name": "Curse of Weakness",
+        "type": "affliction",
+        "description": "Reduce enemy damage and resistance for duration.",
+        "damage_multiplier": 1.1,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Arcane Familiar",
+        "type": "summoning",
+        "description": "Summon magical creature that casts support spells.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "transformation": {
+        "name": "Archmage Form",
+        "type": "transformation",
+        "description": "Ascend to higher magical state with empowered spells.",
+        "damage_multiplier": 2.1,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 75
+        }
+      },
+      "ultimate": {
+        "name": "Apocalypse",
+        "type": "ultimate",
+        "description": "Channel ultimate magical destruction across battlefield.",
+        "damage_multiplier": 4.6,
+        "cooldown": 10.0,
+        "range": 330,
+        "cost": {
+          "mana": 130
+        }
+      }
+    }
+  },
+  "club": {
+    "name": "Club",
+    "description": "Brutal simplicity",
+    "attributes": [
+      "strength",
+      "endurance",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Club Swing",
+        "type": "swift",
+        "description": "Quick heavy swing with knockback.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 100,
+        "cost": {
+          "stamina": 16
+        }
+      },
+      "strong": {
+        "name": "Skull Crusher",
+        "type": "strong",
+        "description": "Devastating blow that can stun and confuse.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 41
+        }
+      },
+      "defensive": {
+        "name": "Block",
+        "type": "defensive",
+        "description": "Use club to deflect and absorb damage.",
+        "damage_multiplier": 0.6,
+        "cooldown": 2.5,
+        "range": 90,
+        "cost": {
+          "stamina": 24
+        }
+      },
+      "movement": {
+        "name": "Charging Strike",
+        "type": "movement",
+        "description": "Rush forward swinging club wildly.",
+        "damage_multiplier": 1.6,
+        "cooldown": 3.0,
+        "range": 150,
+        "cost": {
+          "stamina": 29
+        }
+      },
+      "aura": {
+        "name": "Savage Aura",
+        "type": "aura",
+        "description": "Increase melee damage for nearby allies through intimidation.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 165,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "synergy": {
+        "name": "Brutal Force",
+        "type": "synergy",
+        "description": "Combine strength to break through any defense.",
+        "damage_multiplier": 2.0,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 37
+        }
+      },
+      "affliction": {
+        "name": "Dazed",
+        "type": "affliction",
+        "description": "Leave enemy confused and unable to act effectively.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 39
+        }
+      },
+      "summoning": {
+        "name": "War Band",
+        "type": "summoning",
+        "description": "Summon tribal warrior with club and shield.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 130,
+        "cost": {
+          "mana": 60
+        }
+      },
+      "transformation": {
+        "name": "Primal Rage",
+        "type": "transformation",
+        "description": "Enter primal state with increased strength and ferocity.",
+        "damage_multiplier": 2.3,
+        "cooldown": 8.0,
+        "range": 130,
+        "cost": {
+          "stamina": 62
+        }
+      },
+      "ultimate": {
+        "name": "Rampage",
+        "type": "ultimate",
+        "description": "Go berserk attacking everything in reach repeatedly.",
+        "damage_multiplier": 4.5,
+        "cooldown": 10.0,
+        "range": 150,
+        "cost": {
+          "stamina": 108
+        }
+      }
+    }
+  },
+  "armor": {
+    "name": "Armor",
+    "description": "Living protection",
+    "attributes": [
+      "endurance",
+      "strength",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Armored Strike",
+        "type": "swift",
+        "description": "Quick bash using armor weight for momentum.",
+        "damage_multiplier": 1.3,
+        "cooldown": 1.0,
+        "range": 95,
+        "cost": {
+          "stamina": 14
+        }
+      },
+      "strong": {
+        "name": "Iron Wall",
+        "type": "strong",
+        "description": "Become immovable object that damages those who attack.",
+        "damage_multiplier": 2.2,
+        "cooldown": 4.0,
+        "range": 90,
+        "cost": {
+          "stamina": 36
+        }
+      },
+      "defensive": {
+        "name": "Deflection",
+        "type": "defensive",
+        "description": "Angle armor to deflect attacks harmlessly away.",
+        "damage_multiplier": 0.2,
+        "cooldown": 2.0,
+        "range": 85,
+        "cost": {
+          "stamina": 26
+        }
+      },
+      "movement": {
+        "name": "Armored Advance",
+        "type": "movement",
+        "description": "March forward unstoppable pushing enemies aside.",
+        "damage_multiplier": 1.2,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "stamina": 27
+        }
+      },
+      "aura": {
+        "name": "Steel Resolve",
+        "type": "aura",
+        "description": "Allies near you gain armor and resist fear.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "synergy": {
+        "name": "Fortify",
+        "type": "synergy",
+        "description": "Strengthen armor temporarily making it impenetrable.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Weaken Armor",
+        "type": "affliction",
+        "description": "Strike weak points reducing enemy armor rating.",
+        "damage_multiplier": 1.1,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "stamina": 36
+        }
+      },
+      "summoning": {
+        "name": "Armored Sentinel",
+        "type": "summoning",
+        "description": "Summon heavily armored guardian with taunt ability.",
+        "damage_multiplier": 1.3,
+        "cooldown": 6.0,
+        "range": 135,
+        "cost": {
+          "mana": 62
+        }
+      },
+      "transformation": {
+        "name": "Living Armor",
+        "type": "transformation",
+        "description": "Armor becomes part of you with incredible durability.",
+        "damage_multiplier": 1.9,
+        "cooldown": 8.0,
+        "range": 110,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "ultimate": {
+        "name": "Invincible",
+        "type": "ultimate",
+        "description": "Become completely invulnerable for several turns.",
+        "damage_multiplier": 3.8,
+        "cooldown": 12.0,
+        "range": 100,
+        "cost": {
+          "mana": 140
+        }
+      }
+    }
+  },
+  "steel": {
+    "name": "Steel",
+    "description": "Unbreakable metal",
+    "attributes": [
+      "strength",
+      "endurance",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Steel Strike",
+        "type": "swift",
+        "description": "Quick metallic attack that ignores some armor.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 110,
+        "cost": {
+          "stamina": 17
+        }
+      },
+      "strong": {
+        "name": "Steel Breaker",
+        "type": "strong",
+        "description": "Shatter enemy weapons and armor with raw metal force.",
+        "damage_multiplier": 2.5,
+        "cooldown": 4.0,
+        "range": 110,
+        "cost": {
+          "stamina": 39
+        }
+      },
+      "defensive": {
+        "name": "Steel Skin",
+        "type": "defensive",
+        "description": "Harden skin like steel for massive damage reduction.",
+        "damage_multiplier": 0.4,
+        "cooldown": 3.0,
+        "range": 100,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "movement": {
+        "name": "Steel Rush",
+        "type": "movement",
+        "description": "Move with metallic speed leaving trail of sparks.",
+        "damage_multiplier": 1.4,
+        "cooldown": 3.0,
+        "range": 165,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "aura": {
+        "name": "Metallic Aura",
+        "type": "aura",
+        "description": "Allies gain resistance to physical damage near you.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 175,
+        "cost": {
+          "mana": 27
+        }
+      },
+      "synergy": {
+        "name": "Forge Bond",
+        "type": "synergy",
+        "description": "Merge with metallic items for enhanced properties.",
+        "damage_multiplier": 1.8,
+        "cooldown": 4.0,
+        "range": 120,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "affliction": {
+        "name": "Rust",
+        "type": "affliction",
+        "description": "Corrode enemy equipment reducing effectiveness over time.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 130,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "summoning": {
+        "name": "Steel Golem",
+        "type": "summoning",
+        "description": "Summon metal construct immune to many attacks.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 66
+        }
+      },
+      "transformation": {
+        "name": "Steel Body",
+        "type": "transformation",
+        "description": "Transform into living steel with incredible durability.",
+        "damage_multiplier": 2.1,
+        "cooldown": 8.0,
+        "range": 130,
+        "cost": {
+          "mana": 73
+        }
+      },
+      "ultimate": {
+        "name": "Steel Storm",
+        "type": "ultimate",
+        "description": "Unleash tornado of metal shards cutting everything.",
+        "damage_multiplier": 4.4,
+        "cooldown": 10.0,
+        "range": 280,
+        "cost": {
+          "mana": 128
+        }
+      }
+    }
+  },
+  "fire": {
+    "name": "Fire",
+    "description": "Channel flames of destruction",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Flame Dart",
+        "type": "swift",
+        "description": "Quick projectile of fire with moderate damage.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 250,
+        "cost": {
+          "mana": 18
+        }
+      },
+      "strong": {
+        "name": "Fireball",
+        "type": "strong",
+        "description": "Explosive sphere that damages all enemies in blast radius.",
+        "damage_multiplier": 2.8,
+        "cooldown": 4.0,
+        "range": 300,
+        "cost": {
+          "mana": 45
+        }
+      },
+      "defensive": {
+        "name": "Flame Ward",
+        "type": "defensive",
+        "description": "Shield of fire that damages attackers who strike you.",
+        "damage_multiplier": 1.0,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "movement": {
+        "name": "Flash Step",
+        "type": "movement",
+        "description": "Teleport in burst of flame, leaving fire trail behind.",
+        "damage_multiplier": 0.8,
+        "cooldown": 2.5,
+        "range": 180,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "aura": {
+        "name": "Burning Presence",
+        "type": "aura",
+        "description": "Allies near you deal additional fire damage on attacks.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 25
+        }
+      },
+      "synergy": {
+        "name": "Ignite",
+        "type": "synergy",
+        "description": "Amplify all burning effects, increasing duration and damage.",
+        "damage_multiplier": 1.8,
+        "cooldown": 3.0,
+        "range": 200,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "affliction": {
+        "name": "Immolate",
+        "type": "affliction",
+        "description": "Set enemy ablaze, dealing fire damage each turn.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "summoning": {
+        "name": "Fire Elemental",
+        "type": "summoning",
+        "description": "Summon flame construct that burns enemies continuously.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "transformation": {
+        "name": "Flame Body",
+        "type": "transformation",
+        "description": "Become living fire, immune to fire damage and burning melee attackers.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 75
+        }
+      },
+      "ultimate": {
+        "name": "Inferno",
+        "type": "ultimate",
+        "description": "Create massive firestorm that engulfs entire battlefield.",
+        "damage_multiplier": 4.5,
+        "cooldown": 10.0,
+        "range": 350,
+        "cost": {
+          "mana": 120
+        }
+      }
+    }
+  },
+  "ice": {
+    "name": "Ice",
+    "description": "Freeze enemies in place",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Ice Shard",
+        "type": "swift",
+        "description": "Sharp projectile of ice that pierces armor.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 220,
+        "cost": {
+          "mana": 19
+        }
+      },
+      "strong": {
+        "name": "Avalanche",
+        "type": "strong",
+        "description": "Massive ice and snow cascade that buries enemies.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 260,
+        "cost": {
+          "mana": 47
+        }
+      },
+      "defensive": {
+        "name": "Ice Wall",
+        "type": "defensive",
+        "description": "Create barrier of solid ice that blocks attacks.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 33
+        }
+      },
+      "movement": {
+        "name": "Frost Glide",
+        "type": "movement",
+        "description": "Slide across ice you create, leaving frozen trail.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 185,
+        "cost": {
+          "mana": 27
+        }
+      },
+      "aura": {
+        "name": "Winter's Chill",
+        "type": "aura",
+        "description": "Slow enemy movement and attack speed in area around you.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 190,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "synergy": {
+        "name": "Deep Freeze",
+        "type": "synergy",
+        "description": "Enhance freezing effects, completely immobilizing targets.",
+        "damage_multiplier": 1.7,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "affliction": {
+        "name": "Frostbite",
+        "type": "affliction",
+        "description": "Inflict creeping cold that reduces speed and deals damage.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Ice Golem",
+        "type": "summoning",
+        "description": "Summon frozen construct with high durability and freezing attacks.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 65
+        }
+      },
+      "transformation": {
+        "name": "Frost Form",
+        "type": "transformation",
+        "description": "Become ice itself, gaining armor and freezing touch.",
+        "damage_multiplier": 2.1,
+        "cooldown": 8.0,
+        "range": 150,
+        "cost": {
+          "mana": 72
+        }
+      },
+      "ultimate": {
+        "name": "Eternal Winter",
+        "type": "ultimate",
+        "description": "Freeze entire battlefield, dealing massive damage and immobilizing all enemies.",
+        "damage_multiplier": 4.4,
+        "cooldown": 10.0,
+        "range": 320,
+        "cost": {
+          "mana": 125
+        }
+      }
+    }
+  },
+  "lightning": {
+    "name": "Lightning",
+    "description": "Strike with electric fury",
+    "attributes": [
+      "intelligence",
+      "agility",
+      "perception"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Shock",
+        "type": "swift",
+        "description": "Quick electric jolt that can chain to nearby enemies.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 230,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Lightning Bolt",
+        "type": "strong",
+        "description": "Devastating strike from the sky with high critical chance.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 280,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Static Field",
+        "type": "defensive",
+        "description": "Electric barrier that shocks and repels attackers.",
+        "damage_multiplier": 1.1,
+        "cooldown": 3.0,
+        "range": 150,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "movement": {
+        "name": "Lightning Flash",
+        "type": "movement",
+        "description": "Teleport instantly as bolt of lightning.",
+        "damage_multiplier": 0.9,
+        "cooldown": 2.5,
+        "range": 200,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "aura": {
+        "name": "Charged Aura",
+        "type": "aura",
+        "description": "Electrify area, causing attacks to arc to additional targets.",
+        "damage_multiplier": 1.5,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "synergy": {
+        "name": "Amplify",
+        "type": "synergy",
+        "description": "Supercharge electrical effects for massive damage boost.",
+        "damage_multiplier": 1.9,
+        "cooldown": 3.0,
+        "range": 190,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "affliction": {
+        "name": "Paralysis",
+        "type": "affliction",
+        "description": "Stun enemy with electricity, preventing actions for turns.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "summoning": {
+        "name": "Storm Spirit",
+        "type": "summoning",
+        "description": "Summon electric entity that chains lightning between foes.",
+        "damage_multiplier": 1.7,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "transformation": {
+        "name": "Lightning Form",
+        "type": "transformation",
+        "description": "Become pure electricity with extreme speed and shocking attacks.",
+        "damage_multiplier": 2.3,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 75
+        }
+      },
+      "ultimate": {
+        "name": "Storm Call",
+        "type": "ultimate",
+        "description": "Call down massive lightning storm on all enemies in range.",
+        "damage_multiplier": 4.6,
+        "cooldown": 10.0,
+        "range": 320,
+        "cost": {
+          "mana": 125
+        }
+      }
+    }
+  },
+  "water": {
+    "name": "Water",
+    "description": "Control the flow",
+    "attributes": [
+      "intelligence",
+      "spirit",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Water Whip",
+        "type": "swift",
+        "description": "Lash out with tendril of water for quick strike.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 180,
+        "cost": {
+          "mana": 17
+        }
+      },
+      "strong": {
+        "name": "Tidal Wave",
+        "type": "strong",
+        "description": "Massive wave that sweeps away and damages all in path.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 250,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "defensive": {
+        "name": "Water Shield",
+        "type": "defensive",
+        "description": "Fluid barrier that absorbs and deflects attacks.",
+        "damage_multiplier": 0.4,
+        "cooldown": 2.0,
+        "range": 130,
+        "cost": {
+          "stamina": 30
+        }
+      },
+      "movement": {
+        "name": "Aquatic Speed",
+        "type": "movement",
+        "description": "Flow like water to move rapidly and fluidly.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 160,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "aura": {
+        "name": "Moisture Aura",
+        "type": "aura",
+        "description": "Create mist that reduces enemy accuracy and vision.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 190,
+        "cost": {
+          "mana": 25
+        }
+      },
+      "synergy": {
+        "name": "Water Mark",
+        "type": "synergy",
+        "description": "Mark enemies with water to enhance all water-based attacks.",
+        "damage_multiplier": 1.6,
+        "cooldown": 3.0,
+        "range": 170,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "affliction": {
+        "name": "Drowning",
+        "type": "affliction",
+        "description": "Fill enemy lungs with water, suffocating them over time.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 160,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "summoning": {
+        "name": "Water Elemental",
+        "type": "summoning",
+        "description": "Summon fluid construct that adapts to combat situations.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 65
+        }
+      },
+      "transformation": {
+        "name": "Cloud Form",
+        "type": "transformation",
+        "description": "Become mist, gaining evasion and ability to move through enemies.",
+        "damage_multiplier": 1.8,
+        "cooldown": 5.0,
+        "range": 150,
+        "cost": {
+          "mana": 55
+        }
+      },
+      "ultimate": {
+        "name": "Tsunami",
+        "type": "ultimate",
+        "description": "Summon devastating tidal force that destroys all opposition.",
+        "damage_multiplier": 4.3,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "mana": 110
+        }
+      }
+    }
+  },
+  "earth": {
+    "name": "Earth",
+    "description": "Command stone and soil",
+    "attributes": [
+      "strength",
+      "endurance",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Stone Spike",
+        "type": "swift",
+        "description": "Erupt spike from ground to impale enemy.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 180,
+        "cost": {
+          "mana": 21
+        }
+      },
+      "strong": {
+        "name": "Earthquake",
+        "type": "strong",
+        "description": "Shake ground violently damaging and stunning all nearby.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 230,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Stone Armor",
+        "type": "defensive",
+        "description": "Coat self in rock for massive damage reduction.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 110,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Earth Glide",
+        "type": "movement",
+        "description": "Sink into ground and emerge elsewhere.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 170,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "aura": {
+        "name": "Mountain Stance",
+        "type": "aura",
+        "description": "Grant allies near you increased armor and stability.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 175,
+        "cost": {
+          "mana": 27
+        }
+      },
+      "synergy": {
+        "name": "Petrify",
+        "type": "synergy",
+        "description": "Turn enemies to stone temporarily immobilizing them.",
+        "damage_multiplier": 1.6,
+        "cooldown": 4.0,
+        "range": 160,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Erosion",
+        "type": "affliction",
+        "description": "Wear down enemy defenses over multiple turns.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "summoning": {
+        "name": "Rock Golem",
+        "type": "summoning",
+        "description": "Summon massive stone construct with high durability.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 66
+        }
+      },
+      "transformation": {
+        "name": "Stone Form",
+        "type": "transformation",
+        "description": "Become living rock with incredible defense.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 150,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "ultimate": {
+        "name": "Cataclysm",
+        "type": "ultimate",
+        "description": "Reshape battlefield with devastating earth magic.",
+        "damage_multiplier": 4.4,
+        "cooldown": 10.0,
+        "range": 280,
+        "cost": {
+          "mana": 125
+        }
+      }
+    }
+  },
+  "wind": {
+    "name": "Wind",
+    "description": "Control air currents",
+    "attributes": [
+      "agility",
+      "intelligence",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Wind Blade",
+        "type": "swift",
+        "description": "Slash of cutting wind at medium range.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 210,
+        "cost": {
+          "stamina": 18
+        }
+      },
+      "strong": {
+        "name": "Cyclone",
+        "type": "strong",
+        "description": "Create whirlwind that lifts and damages enemies.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 240,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "defensive": {
+        "name": "Wind Barrier",
+        "type": "defensive",
+        "description": "Swirling winds deflect projectiles and attacks.",
+        "damage_multiplier": 0.4,
+        "cooldown": 2.5,
+        "range": 140,
+        "cost": {
+          "stamina": 26
+        }
+      },
+      "movement": {
+        "name": "Gust",
+        "type": "movement",
+        "description": "Ride wind currents to move rapidly in any direction.",
+        "damage_multiplier": 0.6,
+        "cooldown": 2.0,
+        "range": 200,
+        "cost": {
+          "stamina": 22
+        }
+      },
+      "aura": {
+        "name": "Tailwind",
+        "type": "aura",
+        "description": "Speed boost for allies increasing movement and attack speed.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 195,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "synergy": {
+        "name": "Updraft",
+        "type": "synergy",
+        "description": "Amplify air effects and grant brief flight capability.",
+        "damage_multiplier": 1.5,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "stamina": 30
+        }
+      },
+      "affliction": {
+        "name": "Suffocate",
+        "type": "affliction",
+        "description": "Remove air from enemy lungs causing choking damage.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Air Elemental",
+        "type": "summoning",
+        "description": "Summon wind spirit that buffs allies and pushes enemies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 60
+        }
+      },
+      "transformation": {
+        "name": "Zephyr Form",
+        "type": "transformation",
+        "description": "Become wind itself with extreme mobility.",
+        "damage_multiplier": 1.9,
+        "cooldown": 7.0,
+        "range": 170,
+        "cost": {
+          "stamina": 55
+        }
+      },
+      "ultimate": {
+        "name": "Hurricane",
+        "type": "ultimate",
+        "description": "Summon devastating storm that throws enemies about.",
+        "damage_multiplier": 4.3,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "stamina": 100
+        }
+      }
+    }
+  },
+  "void": {
+    "name": "Void",
+    "description": "Embrace the emptiness",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Void Touch",
+        "type": "swift",
+        "description": "Drain life force with touch of nothingness.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 150,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "strong": {
+        "name": "Singularity",
+        "type": "strong",
+        "description": "Create crushing void that pulls and damages enemies.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 52
+        }
+      },
+      "defensive": {
+        "name": "Void Shield",
+        "type": "defensive",
+        "description": "Surround self with emptiness that erases incoming attacks.",
+        "damage_multiplier": 0.3,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "movement": {
+        "name": "Void Step",
+        "type": "movement",
+        "description": "Step through void to emerge at distant location.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 210,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "aura": {
+        "name": "Entropic Aura",
+        "type": "aura",
+        "description": "Slowly drain life from all enemies in area.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Void Amplification",
+        "type": "synergy",
+        "description": "Enhance void effects to erase resistances and armor.",
+        "damage_multiplier": 1.8,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Entropy",
+        "type": "affliction",
+        "description": "Inflict decay that grows stronger each turn.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "summoning": {
+        "name": "Void Wraith",
+        "type": "summoning",
+        "description": "Summon creature of emptiness that phases through defenses.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "transformation": {
+        "name": "Void Being",
+        "type": "transformation",
+        "description": "Become one with void, gaining phasing and life drain.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 76
+        }
+      },
+      "ultimate": {
+        "name": "Oblivion",
+        "type": "ultimate",
+        "description": "Unleash pure nothingness that erases all in area.",
+        "damage_multiplier": 4.8,
+        "cooldown": 10.0,
+        "range": 290,
+        "cost": {
+          "mana": 135
+        }
+      }
+    }
+  },
+  "energy": {
+    "name": "Energy",
+    "description": "Pure force manipulation",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "perception"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Energy Bolt",
+        "type": "swift",
+        "description": "Quick burst of pure energy at range.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 240,
+        "cost": {
+          "mana": 22
+        }
+      },
+      "strong": {
+        "name": "Power Blast",
+        "type": "strong",
+        "description": "Concentrated energy explosion with knockback.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 260,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Energy Barrier",
+        "type": "defensive",
+        "description": "Force shield that repels physical and magical attacks.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "movement": {
+        "name": "Phase Shift",
+        "type": "movement",
+        "description": "Shift through dimensions to move instantly.",
+        "damage_multiplier": 0.8,
+        "cooldown": 2.5,
+        "range": 190,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "aura": {
+        "name": "Power Aura",
+        "type": "aura",
+        "description": "Radiate energy that boosts all magical damage nearby.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Mana Link",
+        "type": "synergy",
+        "description": "Share magical power with allies for enhanced casting.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "affliction": {
+        "name": "Mana Burn",
+        "type": "affliction",
+        "description": "Drain and burn enemy mana reserves over time.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Energy Construct",
+        "type": "summoning",
+        "description": "Create being of pure energy that fires force bolts.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "transformation": {
+        "name": "Energy Being",
+        "type": "transformation",
+        "description": "Transform into living energy with amplified powers.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 72
+        }
+      },
+      "ultimate": {
+        "name": "Annihilation",
+        "type": "ultimate",
+        "description": "Release massive energy wave that devastates everything.",
+        "damage_multiplier": 4.7,
+        "cooldown": 10.0,
+        "range": 310,
+        "cost": {
+          "mana": 130
+        }
+      }
+    }
+  },
+  "shadow": {
+    "name": "Shadow",
+    "description": "Master of darkness",
+    "attributes": [
+      "intelligence",
+      "agility",
+      "perception"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Shadow Bolt",
+        "type": "swift",
+        "description": "Quick dart of darkness that blinds briefly.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 200,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Umbral Blast",
+        "type": "strong",
+        "description": "Explosion of shadow that fears and damages.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Cloak of Shadows",
+        "type": "defensive",
+        "description": "Wrap self in darkness becoming harder to hit.",
+        "damage_multiplier": 0.3,
+        "cooldown": 2.5,
+        "range": 130,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "movement": {
+        "name": "Shadow Walk",
+        "type": "movement",
+        "description": "Meld with shadows to move unseen and swiftly.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 190,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "aura": {
+        "name": "Nightfall",
+        "type": "aura",
+        "description": "Shroud area in darkness reducing enemy accuracy.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "synergy": {
+        "name": "Shadowmeld",
+        "type": "synergy",
+        "description": "Merge with ally shadows for surprise attacks.",
+        "damage_multiplier": 1.8,
+        "cooldown": 3.0,
+        "range": 170,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "affliction": {
+        "name": "Curse of Darkness",
+        "type": "affliction",
+        "description": "Blind enemy and reduce their vision permanently.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Shadow Fiend",
+        "type": "summoning",
+        "description": "Summon creature of pure darkness that terrorizes foes.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 66
+        }
+      },
+      "transformation": {
+        "name": "Living Shadow",
+        "type": "transformation",
+        "description": "Become shadow with stealth and phase abilities.",
+        "damage_multiplier": 2.1,
+        "cooldown": 7.0,
+        "range": 160,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "ultimate": {
+        "name": "Eclipse",
+        "type": "ultimate",
+        "description": "Plunge battlefield into absolute darkness and strike unseen.",
+        "damage_multiplier": 4.4,
+        "cooldown": 10.0,
+        "range": 290,
+        "cost": {
+          "mana": 128
+        }
+      }
+    }
+  },
+  "smoke": {
+    "name": "Smoke",
+    "description": "Obscure and choke",
+    "attributes": [
+      "intelligence",
+      "agility",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Smoke Dart",
+        "type": "swift",
+        "description": "Quick puff of toxic smoke at target.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 190,
+        "cost": {
+          "mana": 19
+        }
+      },
+      "strong": {
+        "name": "Smoke Bomb",
+        "type": "strong",
+        "description": "Explosive cloud that damages and obscures vision.",
+        "damage_multiplier": 2.5,
+        "cooldown": 4.0,
+        "range": 210,
+        "cost": {
+          "mana": 45
+        }
+      },
+      "defensive": {
+        "name": "Smoke Screen",
+        "type": "defensive",
+        "description": "Create thick smoke to hide and evade attacks.",
+        "damage_multiplier": 0.3,
+        "cooldown": 2.5,
+        "range": 140,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "movement": {
+        "name": "Smoke Dash",
+        "type": "movement",
+        "description": "Vanish in smoke and reappear elsewhere.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 180,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "aura": {
+        "name": "Choking Haze",
+        "type": "aura",
+        "description": "Fill area with smoke that damages and blinds enemies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 175,
+        "cost": {
+          "mana": 27
+        }
+      },
+      "synergy": {
+        "name": "Smoke Synergy",
+        "type": "synergy",
+        "description": "Combine with fire for explosive backdraft.",
+        "damage_multiplier": 1.9,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "affliction": {
+        "name": "Asphyxiate",
+        "type": "affliction",
+        "description": "Fill lungs with toxic smoke causing suffocation.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Smoke Phantom",
+        "type": "summoning",
+        "description": "Summon smoky apparition that confuses enemies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 62
+        }
+      },
+      "transformation": {
+        "name": "Smoke Form",
+        "type": "transformation",
+        "description": "Become smoke able to seep through cracks and gaps.",
+        "damage_multiplier": 1.9,
+        "cooldown": 7.0,
+        "range": 160,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "ultimate": {
+        "name": "Smoke Storm",
+        "type": "ultimate",
+        "description": "Create massive toxic cloud that engulfs battlefield.",
+        "damage_multiplier": 4.2,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "mana": 120
+        }
+      }
+    }
+  },
+  "time": {
+    "name": "Time",
+    "description": "Manipulate temporal flow",
+    "attributes": [
+      "intelligence",
+      "perception",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Time Skip",
+        "type": "swift",
+        "description": "Move forward in time briefly for quick repositioning.",
+        "damage_multiplier": 1.3,
+        "cooldown": 1.0,
+        "range": 160,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "strong": {
+        "name": "Temporal Collapse",
+        "type": "strong",
+        "description": "Age enemies rapidly dealing massive damage.",
+        "damage_multiplier": 2.9,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 54
+        }
+      },
+      "defensive": {
+        "name": "Rewind",
+        "type": "defensive",
+        "description": "Reverse time on self to undo recent damage.",
+        "damage_multiplier": 0.0,
+        "cooldown": 4.0,
+        "range": 100,
+        "cost": {
+          "mana": 45
+        }
+      },
+      "movement": {
+        "name": "Blink Forward",
+        "type": "movement",
+        "description": "Skip ahead in time to move instantly.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 210,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "aura": {
+        "name": "Haste",
+        "type": "aura",
+        "description": "Accelerate time for allies granting extra actions.",
+        "damage_multiplier": 1.3,
+        "cooldown": 6.0,
+        "range": 190,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "synergy": {
+        "name": "Chronoshift",
+        "type": "synergy",
+        "description": "Alter when abilities trigger for perfect timing.",
+        "damage_multiplier": 1.6,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Slow Time",
+        "type": "affliction",
+        "description": "Trap enemy in temporal stasis reducing their speed.",
+        "damage_multiplier": 1.1,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Past Self",
+        "type": "summoning",
+        "description": "Summon version of yourself from recent past.",
+        "damage_multiplier": 1.5,
+        "cooldown": 7.0,
+        "range": 150,
+        "cost": {
+          "mana": 75
+        }
+      },
+      "transformation": {
+        "name": "Timeless Form",
+        "type": "transformation",
+        "description": "Exist outside time immune to most effects.",
+        "damage_multiplier": 1.8,
+        "cooldown": 9.0,
+        "range": 160,
+        "cost": {
+          "mana": 80
+        }
+      },
+      "ultimate": {
+        "name": "Time Stop",
+        "type": "ultimate",
+        "description": "Freeze time for everyone but you for several seconds.",
+        "damage_multiplier": 4.0,
+        "cooldown": 12.0,
+        "range": 250,
+        "cost": {
+          "mana": 150
+        }
+      }
+    }
+  },
+  "space": {
+    "name": "Space",
+    "description": "Warp reality itself",
+    "attributes": [
+      "intelligence",
+      "perception",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Spatial Tear",
+        "type": "swift",
+        "description": "Rip space to damage and disorient enemy.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 220,
+        "cost": {
+          "mana": 23
+        }
+      },
+      "strong": {
+        "name": "Dimensional Rift",
+        "type": "strong",
+        "description": "Open rift that pulls in and crushes enemies.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 240,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Fold Space",
+        "type": "defensive",
+        "description": "Bend space around you to avoid attacks.",
+        "damage_multiplier": 0.4,
+        "cooldown": 3.0,
+        "range": 130,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Teleport",
+        "type": "movement",
+        "description": "Instantly transport to any visible location.",
+        "damage_multiplier": 0.6,
+        "cooldown": 2.5,
+        "range": 250,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "aura": {
+        "name": "Spatial Distortion",
+        "type": "aura",
+        "description": "Warp space increasing effective range of all abilities.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "synergy": {
+        "name": "Redirect",
+        "type": "synergy",
+        "description": "Redirect attacks through portals to other targets.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 210,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Banish",
+        "type": "affliction",
+        "description": "Temporarily exile enemy to pocket dimension.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 190,
+        "cost": {
+          "mana": 52
+        }
+      },
+      "summoning": {
+        "name": "Spatial Anomaly",
+        "type": "summoning",
+        "description": "Create distortion that warps space and damages enemies.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "transformation": {
+        "name": "Higher Dimension",
+        "type": "transformation",
+        "description": "Ascend to higher plane with reality warping powers.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 76
+        }
+      },
+      "ultimate": {
+        "name": "Spatial Collapse",
+        "type": "ultimate",
+        "description": "Collapse space crushing everything in massive area.",
+        "damage_multiplier": 4.7,
+        "cooldown": 10.0,
+        "range": 320,
+        "cost": {
+          "mana": 135
+        }
+      }
+    }
+  },
+  "chaos": {
+    "name": "Chaos",
+    "description": "Embrace unpredictability",
+    "attributes": [
+      "willpower",
+      "intelligence",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Chaos Bolt",
+        "type": "swift",
+        "description": "Unpredictable projectile with random effects.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 210,
+        "cost": {
+          "mana": 22
+        }
+      },
+      "strong": {
+        "name": "Chaos Storm",
+        "type": "strong",
+        "description": "Maelstrom of random destructive energies.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 240,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Chaos Shield",
+        "type": "defensive",
+        "description": "Random defensive barrier with variable effects.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 150,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Chaos Step",
+        "type": "movement",
+        "description": "Teleport to random nearby location.",
+        "damage_multiplier": 0.8,
+        "cooldown": 2.5,
+        "range": 220,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "aura": {
+        "name": "Entropy Aura",
+        "type": "aura",
+        "description": "Random effects occur to all in area each turn.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 190,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Chaos Amplify",
+        "type": "synergy",
+        "description": "Increase randomness for massive effect variance.",
+        "damage_multiplier": 1.8,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Madness",
+        "type": "affliction",
+        "description": "Drive enemy insane causing random uncontrolled actions.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Chaos Spawn",
+        "type": "summoning",
+        "description": "Summon creature that changes form and abilities randomly.",
+        "damage_multiplier": 1.7,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "transformation": {
+        "name": "Chaos Incarnate",
+        "type": "transformation",
+        "description": "Embrace chaos gaining random powerful abilities each turn.",
+        "damage_multiplier": 2.3,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 76
+        }
+      },
+      "ultimate": {
+        "name": "Pure Chaos",
+        "type": "ultimate",
+        "description": "Unleash total randomness causing unpredictable devastation.",
+        "damage_multiplier": 4.8,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "mana": 140
+        }
+      }
+    }
+  },
+  "control": {
+    "name": "Control",
+    "description": "Dominate and command",
+    "attributes": [
+      "willpower",
+      "intelligence",
+      "perception"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Command",
+        "type": "swift",
+        "description": "Force enemy to obey simple order.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 180,
+        "cost": {
+          "mana": 22
+        }
+      },
+      "strong": {
+        "name": "Dominate",
+        "type": "strong",
+        "description": "Take complete control of enemy for short duration.",
+        "damage_multiplier": 2.5,
+        "cooldown": 5.0,
+        "range": 210,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Mind Fortress",
+        "type": "defensive",
+        "description": "Block mental and magical attacks with willpower.",
+        "damage_multiplier": 0.4,
+        "cooldown": 3.0,
+        "range": 150,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "movement": {
+        "name": "Puppet Master",
+        "type": "movement",
+        "description": "Control enemy movement forcing them to relocate.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 190,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "aura": {
+        "name": "Commanding Presence",
+        "type": "aura",
+        "description": "Allies resist control effects and gain willpower.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 195,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "synergy": {
+        "name": "Coordinate",
+        "type": "synergy",
+        "description": "Direct allies for perfect teamwork and timing.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Subjugate",
+        "type": "affliction",
+        "description": "Break enemy will reducing all their capabilities.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "summoning": {
+        "name": "Thrall",
+        "type": "summoning",
+        "description": "Create mind-controlled servant from fallen enemy.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 170,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "transformation": {
+        "name": "Tyrant Form",
+        "type": "transformation",
+        "description": "Become absolute ruler with enhanced control powers.",
+        "damage_multiplier": 2.1,
+        "cooldown": 8.0,
+        "range": 180,
+        "cost": {
+          "mana": 75
+        }
+      },
+      "ultimate": {
+        "name": "Mass Domination",
+        "type": "ultimate",
+        "description": "Control all enemies forcing them to serve you temporarily.",
+        "damage_multiplier": 4.2,
+        "cooldown": 12.0,
+        "range": 280,
+        "cost": {
+          "mana": 145
+        }
+      }
+    }
+  },
+  "mind": {
+    "name": "Mind",
+    "description": "Psychic mastery",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "perception"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Mind Blast",
+        "type": "swift",
+        "description": "Quick psychic attack that disorients.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 200,
+        "cost": {
+          "mana": 21
+        }
+      },
+      "strong": {
+        "name": "Psychic Crush",
+        "type": "strong",
+        "description": "Overwhelming mental assault that devastates minds.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 49
+        }
+      },
+      "defensive": {
+        "name": "Mental Barrier",
+        "type": "defensive",
+        "description": "Shield mind from attacks and intrusion.",
+        "damage_multiplier": 0.4,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Telekinesis",
+        "type": "movement",
+        "description": "Move self or objects with mind power.",
+        "damage_multiplier": 0.8,
+        "cooldown": 2.5,
+        "range": 180,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "aura": {
+        "name": "Telepathic Link",
+        "type": "aura",
+        "description": "Connect minds of allies for perfect coordination.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Mind Meld",
+        "type": "synergy",
+        "description": "Combine mental powers with ally for amplification.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Mental Break",
+        "type": "affliction",
+        "description": "Shatter enemy psyche reducing all mental capabilities.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Psychic Construct",
+        "type": "summoning",
+        "description": "Create being of pure thought to fight for you.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "transformation": {
+        "name": "Transcendent Mind",
+        "type": "transformation",
+        "description": "Ascend to pure consciousness with godlike mental powers.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 74
+        }
+      },
+      "ultimate": {
+        "name": "Mind Storm",
+        "type": "ultimate",
+        "description": "Unleash psychic tempest that overwhelms all minds.",
+        "damage_multiplier": 4.5,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "mana": 130
+        }
+      }
+    }
+  },
+  "magic": {
+    "name": "Magic",
+    "description": "Pure arcane power",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Magic Missile",
+        "type": "swift",
+        "description": "Auto-targeting magical projectile.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 250,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Arcane Explosion",
+        "type": "strong",
+        "description": "Massive blast of raw magical energy.",
+        "damage_multiplier": 2.8,
+        "cooldown": 4.0,
+        "range": 270,
+        "cost": {
+          "mana": 51
+        }
+      },
+      "defensive": {
+        "name": "Magic Shield",
+        "type": "defensive",
+        "description": "Impenetrable barrier of pure magic.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 130,
+        "cost": {
+          "mana": 37
+        }
+      },
+      "movement": {
+        "name": "Arcane Leap",
+        "type": "movement",
+        "description": "Teleport using magical pathways.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 200,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "aura": {
+        "name": "Arcane Aura",
+        "type": "aura",
+        "description": "Empower all magical effects in area.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 195,
+        "cost": {
+          "mana": 31
+        }
+      },
+      "synergy": {
+        "name": "Spell Echo",
+        "type": "synergy",
+        "description": "Duplicate last spell cast for free.",
+        "damage_multiplier": 1.6,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "affliction": {
+        "name": "Arcane Curse",
+        "type": "affliction",
+        "description": "Inflict magical debuff that amplifies all damage taken.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "summoning": {
+        "name": "Arcane Servant",
+        "type": "summoning",
+        "description": "Summon pure magic given form and purpose.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "transformation": {
+        "name": "Arcane Ascension",
+        "type": "transformation",
+        "description": "Become avatar of magic itself.",
+        "damage_multiplier": 2.3,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 77
+        }
+      },
+      "ultimate": {
+        "name": "Spell Supernova",
+        "type": "ultimate",
+        "description": "Detonate all magic in area for cataclysmic damage.",
+        "damage_multiplier": 4.8,
+        "cooldown": 10.0,
+        "range": 330,
+        "cost": {
+          "mana": 140
+        }
+      }
+    }
+  },
+  "blood": {
+    "name": "Blood",
+    "description": "Life force manipulation",
+    "attributes": [
+      "willpower",
+      "endurance",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Blood Lance",
+        "type": "swift",
+        "description": "Projectile of crystalized blood that drains life.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 190,
+        "cost": {
+          "hp": 15
+        }
+      },
+      "strong": {
+        "name": "Hemorrhage",
+        "type": "strong",
+        "description": "Rupture blood vessels dealing massive internal damage.",
+        "damage_multiplier": 2.8,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "hp": 35
+        }
+      },
+      "defensive": {
+        "name": "Blood Aegis",
+        "type": "defensive",
+        "description": "Shield of blood that absorbs damage and heals you.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "hp": 25
+        }
+      },
+      "movement": {
+        "name": "Crimson Dash",
+        "type": "movement",
+        "description": "Burst into blood mist and reform at location.",
+        "damage_multiplier": 0.9,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "hp": 20
+        }
+      },
+      "aura": {
+        "name": "Sanguine Aura",
+        "type": "aura",
+        "description": "Convert portion of damage dealt into healing for nearby allies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "hp": 20
+        }
+      },
+      "synergy": {
+        "name": "Blood Pact",
+        "type": "synergy",
+        "description": "Link with ally to share health and strengthen both.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 160,
+        "cost": {
+          "hp": 30
+        }
+      },
+      "affliction": {
+        "name": "Exsanguinate",
+        "type": "affliction",
+        "description": "Cause enemy to bleed profusely over many turns.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "hp": 25
+        }
+      },
+      "summoning": {
+        "name": "Blood Golem",
+        "type": "summoning",
+        "description": "Create construct from blood that grows stronger with kills.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "hp": 50
+        }
+      },
+      "transformation": {
+        "name": "Vampiric Form",
+        "type": "transformation",
+        "description": "Transform into vampire with lifesteal on all attacks.",
+        "damage_multiplier": 2.3,
+        "cooldown": 8.0,
+        "range": 150,
+        "cost": {
+          "hp": 40
+        }
+      },
+      "ultimate": {
+        "name": "Blood Moon",
+        "type": "ultimate",
+        "description": "Empower all blood magic and drain life from all enemies.",
+        "damage_multiplier": 4.6,
+        "cooldown": 10.0,
+        "range": 270,
+        "cost": {
+          "hp": 75
+        }
+      }
+    }
+  },
+  "death": {
+    "name": "Death",
+    "description": "Command the end",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Death Touch",
+        "type": "swift",
+        "description": "Drain life force with touch of death.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 130,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "strong": {
+        "name": "Death Coil",
+        "type": "strong",
+        "description": "Powerful necrotic energy that damages and heals.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 52
+        }
+      },
+      "defensive": {
+        "name": "Bone Shield",
+        "type": "defensive",
+        "description": "Shield of bones that absorbs damage.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Death Walk",
+        "type": "movement",
+        "description": "Phase through material world as undead spirit.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "aura": {
+        "name": "Aura of Decay",
+        "type": "aura",
+        "description": "Rot living enemies while empowering undead allies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Soul Harvest",
+        "type": "synergy",
+        "description": "Collect souls to empower death magic.",
+        "damage_multiplier": 1.8,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Curse of Death",
+        "type": "affliction",
+        "description": "Mark enemy for death causing escalating damage.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "summoning": {
+        "name": "Raise Dead",
+        "type": "summoning",
+        "description": "Animate corpses to fight as undead servants.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 72
+        }
+      },
+      "transformation": {
+        "name": "Lich Form",
+        "type": "transformation",
+        "description": "Become undead with immunity to death effects.",
+        "damage_multiplier": 2.3,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 78
+        }
+      },
+      "ultimate": {
+        "name": "Apocalypse",
+        "type": "ultimate",
+        "description": "Bring end times killing all below threshold instantly.",
+        "damage_multiplier": 4.9,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "mana": 140
+        }
+      }
+    }
+  },
+  "life": {
+    "name": "Life",
+    "description": "Channel vital energy",
+    "attributes": [
+      "spirit",
+      "willpower",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Healing Touch",
+        "type": "swift",
+        "description": "Quick burst of healing energy.",
+        "damage_multiplier": 1.2,
+        "cooldown": 1.0,
+        "range": 160,
+        "cost": {
+          "mana": 22
+        }
+      },
+      "strong": {
+        "name": "Greater Heal",
+        "type": "strong",
+        "description": "Powerful restoration of health and vitality.",
+        "damage_multiplier": 2.4,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Life Barrier",
+        "type": "defensive",
+        "description": "Shield that converts damage into healing.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "movement": {
+        "name": "Rejuvenate",
+        "type": "movement",
+        "description": "Move swiftly while healing yourself gradually.",
+        "damage_multiplier": 0.8,
+        "cooldown": 3.0,
+        "range": 170,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "aura": {
+        "name": "Aura of Life",
+        "type": "aura",
+        "description": "Constant healing and regeneration for all allies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 195,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "synergy": {
+        "name": "Life Link",
+        "type": "synergy",
+        "description": "Connect life forces to share healing and damage.",
+        "damage_multiplier": 1.6,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Overgrowth",
+        "type": "affliction",
+        "description": "Cause uncontrolled growth that restrains enemy.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "summoning": {
+        "name": "Healing Spirit",
+        "type": "summoning",
+        "description": "Summon spirit that continuously heals allies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 66
+        }
+      },
+      "transformation": {
+        "name": "Avatar of Life",
+        "type": "transformation",
+        "description": "Become source of life with massive healing output.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 74
+        }
+      },
+      "ultimate": {
+        "name": "Resurrection",
+        "type": "ultimate",
+        "description": "Restore fallen allies and heal all to full health.",
+        "damage_multiplier": 4.0,
+        "cooldown": 12.0,
+        "range": 250,
+        "cost": {
+          "mana": 150
+        }
+      }
+    }
+  },
+  "nature": {
+    "name": "Nature",
+    "description": "Harness natural forces",
+    "attributes": [
+      "spirit",
+      "endurance",
+      "intelligence"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Thorn Strike",
+        "type": "swift",
+        "description": "Quick attack with razor-sharp thorns.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 160,
+        "cost": {
+          "mana": 19
+        }
+      },
+      "strong": {
+        "name": "Nature's Wrath",
+        "type": "strong",
+        "description": "Unleash fury of nature with vines and roots.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "defensive": {
+        "name": "Bark Skin",
+        "type": "defensive",
+        "description": "Harden skin like tree bark for damage reduction.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "movement": {
+        "name": "Forest Step",
+        "type": "movement",
+        "description": "Move through plants and terrain without hindrance.",
+        "damage_multiplier": 0.6,
+        "cooldown": 2.5,
+        "range": 180,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "aura": {
+        "name": "Growth",
+        "type": "aura",
+        "description": "Accelerate healing and regeneration for nearby allies.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "synergy": {
+        "name": "Symbiosis",
+        "type": "synergy",
+        "description": "Link with ally for mutual enhancement and healing.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "affliction": {
+        "name": "Poison Spores",
+        "type": "affliction",
+        "description": "Release toxins that damage and weaken over time.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "summoning": {
+        "name": "Treant",
+        "type": "summoning",
+        "description": "Summon ancient tree guardian with massive health.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 64
+        }
+      },
+      "transformation": {
+        "name": "Wild Shape",
+        "type": "transformation",
+        "description": "Transform into beast with enhanced physical abilities.",
+        "damage_multiplier": 2.0,
+        "cooldown": 7.0,
+        "range": 140,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "ultimate": {
+        "name": "Force of Nature",
+        "type": "ultimate",
+        "description": "Become avatar of nature with overwhelming power.",
+        "damage_multiplier": 4.3,
+        "cooldown": 10.0,
+        "range": 290,
+        "cost": {
+          "mana": 122
+        }
+      }
+    }
+  },
+  "dragon": {
+    "name": "Dragon",
+    "description": "Ancient draconic power",
+    "attributes": [
+      "strength",
+      "willpower",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Dragon Claw",
+        "type": "swift",
+        "description": "Slash with dragon-empowered strike.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 140,
+        "cost": {
+          "stamina": 18
+        }
+      },
+      "strong": {
+        "name": "Dragon Breath",
+        "type": "strong",
+        "description": "Breathe elemental destruction in cone.",
+        "damage_multiplier": 2.9,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 52
+        }
+      },
+      "defensive": {
+        "name": "Dragon Scales",
+        "type": "defensive",
+        "description": "Grow scales providing massive armor.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "movement": {
+        "name": "Dragon Wings",
+        "type": "movement",
+        "description": "Sprout wings for flight and rapid movement.",
+        "damage_multiplier": 1.0,
+        "cooldown": 3.0,
+        "range": 200,
+        "cost": {
+          "stamina": 32
+        }
+      },
+      "aura": {
+        "name": "Dragon's Majesty",
+        "type": "aura",
+        "description": "Intimidate enemies while empowering allies.",
+        "damage_multiplier": 1.5,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "synergy": {
+        "name": "Dragon's Fury",
+        "type": "synergy",
+        "description": "Channel rage for devastating combo attacks.",
+        "damage_multiplier": 2.1,
+        "cooldown": 4.0,
+        "range": 160,
+        "cost": {
+          "stamina": 42
+        }
+      },
+      "affliction": {
+        "name": "Dragon Fear",
+        "type": "affliction",
+        "description": "Terrify enemies forcing them to flee.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 210,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Call Dragon",
+        "type": "summoning",
+        "description": "Summon lesser dragon to fight alongside you.",
+        "damage_multiplier": 1.8,
+        "cooldown": 7.0,
+        "range": 170,
+        "cost": {
+          "mana": 80
+        }
+      },
+      "transformation": {
+        "name": "True Dragon Form",
+        "type": "transformation",
+        "description": "Transform into full dragon with overwhelming power.",
+        "damage_multiplier": 2.6,
+        "cooldown": 9.0,
+        "range": 180,
+        "cost": {
+          "mana": 85,
+          "stamina": 50
+        }
+      },
+      "ultimate": {
+        "name": "Dragon's Wrath",
+        "type": "ultimate",
+        "description": "Unleash full draconic might destroying all opposition.",
+        "damage_multiplier": 5.0,
+        "cooldown": 10.0,
+        "range": 320,
+        "cost": {
+          "mana": 145
+        }
+      }
+    }
+  },
+  "phoenix": {
+    "name": "Phoenix",
+    "description": "Eternal rebirth",
+    "attributes": [
+      "endurance",
+      "willpower",
+      "intelligence"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Flame Feather",
+        "type": "swift",
+        "description": "Launch burning feather projectile.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 230,
+        "cost": {
+          "mana": 21
+        }
+      },
+      "strong": {
+        "name": "Infernal Plume",
+        "type": "strong",
+        "description": "Rain fire from above in devastating area.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 270,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Flame Shield",
+        "type": "defensive",
+        "description": "Protective fire that burns attackers.",
+        "damage_multiplier": 0.8,
+        "cooldown": 3.0,
+        "range": 130,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Phoenix Flight",
+        "type": "movement",
+        "description": "Soar on wings of flame with great speed.",
+        "damage_multiplier": 0.9,
+        "cooldown": 2.5,
+        "range": 210,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "aura": {
+        "name": "Eternal Flame",
+        "type": "aura",
+        "description": "Allies gradually heal and resist fire damage.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 190,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Immolation",
+        "type": "synergy",
+        "description": "Self-ignite to boost fire damage massively.",
+        "damage_multiplier": 2.0,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "hp": 30,
+          "mana": 35
+        }
+      },
+      "affliction": {
+        "name": "Burn",
+        "type": "affliction",
+        "description": "Set enemy ablaze with phoenix fire that never dies.",
+        "damage_multiplier": 1.6,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "summoning": {
+        "name": "Phoenix Companion",
+        "type": "summoning",
+        "description": "Summon phoenix that resurrects when killed once.",
+        "damage_multiplier": 1.7,
+        "cooldown": 7.0,
+        "range": 160,
+        "cost": {
+          "mana": 75
+        }
+      },
+      "transformation": {
+        "name": "Phoenix Rebirth",
+        "type": "transformation",
+        "description": "Die and resurrect stronger with full health.",
+        "damage_multiplier": 2.4,
+        "cooldown": 10.0,
+        "range": 150,
+        "cost": {
+          "mana": 80
+        }
+      },
+      "ultimate": {
+        "name": "Supernova",
+        "type": "ultimate",
+        "description": "Explode in phoenix fire then resurrect at full power.",
+        "damage_multiplier": 4.8,
+        "cooldown": 12.0,
+        "range": 310,
+        "cost": {
+          "mana": 140
+        }
+      }
+    }
+  },
+  "reflection": {
+    "name": "Reflection",
+    "description": "Mirror and duplicate",
+    "attributes": [
+      "intelligence",
+      "perception",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Mirror Strike",
+        "type": "swift",
+        "description": "Attack that copies and reflects enemy move.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 170,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Shatter",
+        "type": "strong",
+        "description": "Break reflections causing multi-hit damage.",
+        "damage_multiplier": 2.5,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "defensive": {
+        "name": "Mirror Shield",
+        "type": "defensive",
+        "description": "Reflect portion of damage back to attacker.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "movement": {
+        "name": "Reflection Step",
+        "type": "movement",
+        "description": "Teleport by stepping through mirror dimension.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 190,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "aura": {
+        "name": "Hall of Mirrors",
+        "type": "aura",
+        "description": "Create illusions confusing enemies in area.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Copy",
+        "type": "synergy",
+        "description": "Duplicate ally ability to cast it yourself.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "affliction": {
+        "name": "Fragmented Mind",
+        "type": "affliction",
+        "description": "Splinter enemy consciousness reducing effectiveness.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Mirror Image",
+        "type": "summoning",
+        "description": "Create perfect duplicate that mimics your actions.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 66
+        }
+      },
+      "transformation": {
+        "name": "Mirror Form",
+        "type": "transformation",
+        "description": "Become living reflection able to duplicate any ability seen.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 72
+        }
+      },
+      "ultimate": {
+        "name": "Infinite Mirrors",
+        "type": "ultimate",
+        "description": "Create maze of reflections multiplying all your attacks.",
+        "damage_multiplier": 4.4,
+        "cooldown": 10.0,
+        "range": 280,
+        "cost": {
+          "mana": 135
+        }
+      }
+    }
+  },
+  "stars": {
+    "name": "Stars",
+    "description": "Celestial power",
+    "attributes": [
+      "intelligence",
+      "spirit",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Starlight",
+        "type": "swift",
+        "description": "Beam of stellar light that pierces darkness.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 260,
+        "cost": {
+          "mana": 22
+        }
+      },
+      "strong": {
+        "name": "Falling Star",
+        "type": "strong",
+        "description": "Call down meteor from the heavens.",
+        "damage_multiplier": 2.8,
+        "cooldown": 4.0,
+        "range": 290,
+        "cost": {
+          "mana": 51
+        }
+      },
+      "defensive": {
+        "name": "Star Shield",
+        "type": "defensive",
+        "description": "Barrier of starlight that reflects attacks.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 37
+        }
+      },
+      "movement": {
+        "name": "Cosmic Step",
+        "type": "movement",
+        "description": "Teleport through stellar pathways.",
+        "damage_multiplier": 0.6,
+        "cooldown": 2.5,
+        "range": 230,
+        "cost": {
+          "mana": 33
+        }
+      },
+      "aura": {
+        "name": "Stellar Aura",
+        "type": "aura",
+        "description": "Bathe allies in starlight granting resistance.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 31
+        }
+      },
+      "synergy": {
+        "name": "Constellation",
+        "type": "synergy",
+        "description": "Link stars for powerful combo effects.",
+        "damage_multiplier": 1.8,
+        "cooldown": 4.0,
+        "range": 210,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Star Curse",
+        "type": "affliction",
+        "description": "Mark enemy with burning star that grows brighter.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 47
+        }
+      },
+      "summoning": {
+        "name": "Star Spirit",
+        "type": "summoning",
+        "description": "Summon celestial being of pure starlight.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 170,
+        "cost": {
+          "mana": 69
+        }
+      },
+      "transformation": {
+        "name": "Stellar Form",
+        "type": "transformation",
+        "description": "Become living star with radiant powers.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 75
+        }
+      },
+      "ultimate": {
+        "name": "Supernova",
+        "type": "ultimate",
+        "description": "Explode like dying star obliterating everything.",
+        "damage_multiplier": 4.9,
+        "cooldown": 10.0,
+        "range": 340,
+        "cost": {
+          "mana": 142
+        }
+      }
+    }
+  },
+  "distance": {
+    "name": "Distance",
+    "description": "Control space between",
+    "attributes": [
+      "perception",
+      "intelligence",
+      "agility"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Far Strike",
+        "type": "swift",
+        "description": "Attack from extreme range ignoring distance.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 300,
+        "cost": {
+          "mana": 23
+        }
+      },
+      "strong": {
+        "name": "Compression",
+        "type": "strong",
+        "description": "Collapse distance crushing enemies together.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 250,
+        "cost": {
+          "mana": 49
+        }
+      },
+      "defensive": {
+        "name": "Expand Gap",
+        "type": "defensive",
+        "description": "Increase distance from attackers suddenly.",
+        "damage_multiplier": 0.4,
+        "cooldown": 2.5,
+        "range": 150,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "movement": {
+        "name": "Close Distance",
+        "type": "movement",
+        "description": "Eliminate gap between you and target instantly.",
+        "damage_multiplier": 0.8,
+        "cooldown": 2.5,
+        "range": 280,
+        "cost": {
+          "mana": 31
+        }
+      },
+      "aura": {
+        "name": "Distortion Field",
+        "type": "aura",
+        "description": "Warp perceived distances confusing enemies.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 210,
+        "cost": {
+          "mana": 29
+        }
+      },
+      "synergy": {
+        "name": "Range Extension",
+        "type": "synergy",
+        "description": "Amplify range of all abilities dramatically.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Isolation",
+        "type": "affliction",
+        "description": "Separate enemy from allies making them vulnerable.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 45
+        }
+      },
+      "summoning": {
+        "name": "Remote Ally",
+        "type": "summoning",
+        "description": "Summon ally that fights from great distance.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 250,
+        "cost": {
+          "mana": 67
+        }
+      },
+      "transformation": {
+        "name": "Everywhere Form",
+        "type": "transformation",
+        "description": "Exist at all distances simultaneously.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 300,
+        "cost": {
+          "mana": 74
+        }
+      },
+      "ultimate": {
+        "name": "Infinite Reach",
+        "type": "ultimate",
+        "description": "Attack all enemies regardless of distance.",
+        "damage_multiplier": 4.3,
+        "cooldown": 10.0,
+        "range": 9999,
+        "cost": {
+          "mana": 135
+        }
+      }
+    }
+  },
+  "disease": {
+    "name": "Disease",
+    "description": "Plague and pestilence",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Contagion",
+        "type": "swift",
+        "description": "Quick infection that weakens target.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 170,
+        "cost": {
+          "mana": 21
+        }
+      },
+      "strong": {
+        "name": "Plague",
+        "type": "strong",
+        "description": "Virulent disease that spreads between enemies.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Immunity",
+        "type": "defensive",
+        "description": "Become immune to all diseases and poisons.",
+        "damage_multiplier": 0.3,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Pestilent Cloud",
+        "type": "movement",
+        "description": "Move as cloud of disease infecting all touched.",
+        "damage_multiplier": 1.0,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "mana": 33
+        }
+      },
+      "aura": {
+        "name": "Epidemic",
+        "type": "aura",
+        "description": "Constant disease aura that weakens all enemies.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Mutate",
+        "type": "synergy",
+        "description": "Evolve diseases to overcome resistances.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 41
+        }
+      },
+      "affliction": {
+        "name": "Wasting Sickness",
+        "type": "affliction",
+        "description": "Inflict disease that grows worse each turn.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "summoning": {
+        "name": "Plague Bearer",
+        "type": "summoning",
+        "description": "Summon diseased creature that infects enemies.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "transformation": {
+        "name": "Disease Incarnate",
+        "type": "transformation",
+        "description": "Become living plague immune to damage.",
+        "damage_multiplier": 2.1,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 76
+        }
+      },
+      "ultimate": {
+        "name": "Pandemic",
+        "type": "ultimate",
+        "description": "Unleash ultimate plague that devastates all life.",
+        "damage_multiplier": 4.7,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "mana": 138
+        }
+      }
+    }
+  },
+  "rage": {
+    "name": "Rage",
+    "description": "Uncontrolled fury",
+    "attributes": [
+      "strength",
+      "endurance",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Fury Strike",
+        "type": "swift",
+        "description": "Angry quick attack with high damage.",
+        "damage_multiplier": 1.7,
+        "cooldown": 1.0,
+        "range": 120,
+        "cost": {
+          "stamina": 18
+        }
+      },
+      "strong": {
+        "name": "Rage Explosion",
+        "type": "strong",
+        "description": "Unleash fury in devastating area attack.",
+        "damage_multiplier": 2.9,
+        "cooldown": 4.0,
+        "range": 150,
+        "cost": {
+          "stamina": 45
+        }
+      },
+      "defensive": {
+        "name": "Angry Defense",
+        "type": "defensive",
+        "description": "Rage protects you and empowers counters.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 110,
+        "cost": {
+          "stamina": 25
+        }
+      },
+      "movement": {
+        "name": "Rage Charge",
+        "type": "movement",
+        "description": "Furious rush that tramples everything in path.",
+        "damage_multiplier": 1.8,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "stamina": 30
+        }
+      },
+      "aura": {
+        "name": "Rage Aura",
+        "type": "aura",
+        "description": "Empower nearby allies with fury and anger.",
+        "damage_multiplier": 1.5,
+        "cooldown": 5.0,
+        "range": 170,
+        "cost": {
+          "stamina": 35
+        }
+      },
+      "synergy": {
+        "name": "Feed Rage",
+        "type": "synergy",
+        "description": "Build anger with each hit increasing power.",
+        "damage_multiplier": 2.0,
+        "cooldown": 3.0,
+        "range": 130,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "affliction": {
+        "name": "Enrage",
+        "type": "affliction",
+        "description": "Drive enemy berserk making them attack wildly.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 160,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "summoning": {
+        "name": "Rage Spirit",
+        "type": "summoning",
+        "description": "Summon embodiment of fury that grows stronger.",
+        "damage_multiplier": 1.7,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 64
+        }
+      },
+      "transformation": {
+        "name": "Primal Rage",
+        "type": "transformation",
+        "description": "Enter state of pure fury with extreme damage.",
+        "damage_multiplier": 2.5,
+        "cooldown": 8.0,
+        "range": 150,
+        "cost": {
+          "stamina": 65
+        }
+      },
+      "ultimate": {
+        "name": "Infinite Rage",
+        "type": "ultimate",
+        "description": "Become avatar of anger destroying everything.",
+        "damage_multiplier": 5.0,
+        "cooldown": 10.0,
+        "range": 200,
+        "cost": {
+          "stamina": 120
+        }
+      }
+    }
+  },
+  "speed": {
+    "name": "Speed",
+    "description": "Ultimate velocity",
+    "attributes": [
+      "agility",
+      "perception",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Strike",
+        "type": "swift",
+        "description": "Lightning fast attack that hits multiple times.",
+        "damage_multiplier": 1.7,
+        "cooldown": 1.0,
+        "range": 140,
+        "cost": {
+          "stamina": 16
+        }
+      },
+      "strong": {
+        "name": "Speed Blitz",
+        "type": "strong",
+        "description": "Overwhelming barrage of rapid strikes.",
+        "damage_multiplier": 2.4,
+        "cooldown": 4.0,
+        "range": 160,
+        "cost": {
+          "stamina": 40
+        }
+      },
+      "defensive": {
+        "name": "Speed Dodge",
+        "type": "defensive",
+        "description": "Move too fast for enemies to hit.",
+        "damage_multiplier": 0.2,
+        "cooldown": 2.0,
+        "range": 130,
+        "cost": {
+          "stamina": 20
+        }
+      },
+      "movement": {
+        "name": "Super Speed",
+        "type": "movement",
+        "description": "Move at incredible velocity across battlefield.",
+        "damage_multiplier": 1.0,
+        "cooldown": 3.0,
+        "range": 300,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "aura": {
+        "name": "Haste Aura",
+        "type": "aura",
+        "description": "Speed up all allies in area dramatically.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "synergy": {
+        "name": "Double Time",
+        "type": "synergy",
+        "description": "Act twice in single turn with speed.",
+        "damage_multiplier": 2.0,
+        "cooldown": 5.0,
+        "range": 150,
+        "cost": {
+          "stamina": 45
+        }
+      },
+      "affliction": {
+        "name": "Speed Drain",
+        "type": "affliction",
+        "description": "Slow enemy to crawl while you accelerate.",
+        "damage_multiplier": 1.1,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "stamina": 35
+        }
+      },
+      "summoning": {
+        "name": "Speed Clone",
+        "type": "summoning",
+        "description": "Create afterimage that mimics your speed.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 58
+        }
+      },
+      "transformation": {
+        "name": "Speed Force",
+        "type": "transformation",
+        "description": "Become pure speed transcending time.",
+        "damage_multiplier": 2.5,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "stamina": 65
+        }
+      },
+      "ultimate": {
+        "name": "Time Stop",
+        "type": "ultimate",
+        "description": "Move so fast time appears frozen to you.",
+        "damage_multiplier": 4.5,
+        "cooldown": 10.0,
+        "range": 200,
+        "cost": {
+          "stamina": 110
+        }
+      }
+    }
+  },
+  "power": {
+    "name": "Power",
+    "description": "Raw overwhelming strength",
+    "attributes": [
+      "strength",
+      "endurance",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Power Punch",
+        "type": "swift",
+        "description": "Strong quick hit with raw force.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 110,
+        "cost": {
+          "stamina": 17
+        }
+      },
+      "strong": {
+        "name": "Ultimate Power",
+        "type": "strong",
+        "description": "Release maximum strength in single blow.",
+        "damage_multiplier": 2.8,
+        "cooldown": 4.0,
+        "range": 130,
+        "cost": {
+          "stamina": 44
+        }
+      },
+      "defensive": {
+        "name": "Power Block",
+        "type": "defensive",
+        "description": "Resist attacks with pure strength.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 110,
+        "cost": {
+          "stamina": 26
+        }
+      },
+      "movement": {
+        "name": "Power Jump",
+        "type": "movement",
+        "description": "Leap great distances with raw power.",
+        "damage_multiplier": 1.5,
+        "cooldown": 3.0,
+        "range": 180,
+        "cost": {
+          "stamina": 28
+        }
+      },
+      "aura": {
+        "name": "Power Aura",
+        "type": "aura",
+        "description": "Empower allies with raw strength boost.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 175,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Power Boost",
+        "type": "synergy",
+        "description": "Amplify all strength-based effects.",
+        "damage_multiplier": 2.0,
+        "cooldown": 4.0,
+        "range": 150,
+        "cost": {
+          "stamina": 36
+        }
+      },
+      "affliction": {
+        "name": "Overwhelm",
+        "type": "affliction",
+        "description": "Crush enemy with pure force weakening them.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 140,
+        "cost": {
+          "stamina": 42
+        }
+      },
+      "summoning": {
+        "name": "Power Avatar",
+        "type": "summoning",
+        "description": "Summon manifestation of pure strength.",
+        "damage_multiplier": 1.7,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "transformation": {
+        "name": "Power Form",
+        "type": "transformation",
+        "description": "Transform into peak physical condition.",
+        "damage_multiplier": 2.5,
+        "cooldown": 8.0,
+        "range": 150,
+        "cost": {
+          "stamina": 65
+        }
+      },
+      "ultimate": {
+        "name": "Limitless Power",
+        "type": "ultimate",
+        "description": "Tap into infinite strength for devastating effect.",
+        "damage_multiplier": 5.0,
+        "cooldown": 10.0,
+        "range": 180,
+        "cost": {
+          "stamina": 125
+        }
+      }
+    }
+  },
+  "creation": {
+    "name": "Creation",
+    "description": "Forge reality itself",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Create",
+        "type": "swift",
+        "description": "Instantly manifest small object or effect.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 160,
+        "cost": {
+          "mana": 23
+        }
+      },
+      "strong": {
+        "name": "Major Creation",
+        "type": "strong",
+        "description": "Create complex powerful construct.",
+        "damage_multiplier": 2.4,
+        "cooldown": 5.0,
+        "range": 190,
+        "cost": {
+          "mana": 50
+        }
+      },
+      "defensive": {
+        "name": "Create Wall",
+        "type": "defensive",
+        "description": "Manifest instant barrier from nothing.",
+        "damage_multiplier": 0.4,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "movement": {
+        "name": "Create Path",
+        "type": "movement",
+        "description": "Make route through obstacles by creating.",
+        "damage_multiplier": 0.7,
+        "cooldown": 3.0,
+        "range": 200,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "aura": {
+        "name": "Creation Aura",
+        "type": "aura",
+        "description": "Continuously manifest helpful effects.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "synergy": {
+        "name": "Combine",
+        "type": "synergy",
+        "description": "Merge creations for enhanced properties.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Uncreate",
+        "type": "affliction",
+        "description": "Unmake enemy equipment and defenses.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Create Life",
+        "type": "summoning",
+        "description": "Forge new living creature to serve you.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 72
+        }
+      },
+      "transformation": {
+        "name": "Creator Form",
+        "type": "transformation",
+        "description": "Become godlike with power to create anything.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 76
+        }
+      },
+      "ultimate": {
+        "name": "Genesis",
+        "type": "ultimate",
+        "description": "Create new reality reshaping battlefield entirely.",
+        "damage_multiplier": 4.5,
+        "cooldown": 12.0,
+        "range": 300,
+        "cost": {
+          "mana": 150
+        }
+      }
+    }
+  },
+  "destruction": {
+    "name": "Destruction",
+    "description": "Unmake all things",
+    "attributes": [
+      "strength",
+      "willpower",
+      "intelligence"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Destroy",
+        "type": "swift",
+        "description": "Rapidly break down target defenses.",
+        "damage_multiplier": 1.6,
+        "cooldown": 1.0,
+        "range": 150,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "strong": {
+        "name": "Annihilate",
+        "type": "strong",
+        "description": "Completely destroy target and surroundings.",
+        "damage_multiplier": 2.9,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 53
+        }
+      },
+      "defensive": {
+        "name": "Destroy Attack",
+        "type": "defensive",
+        "description": "Unmake incoming attacks before they land.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 130,
+        "cost": {
+          "mana": 39
+        }
+      },
+      "movement": {
+        "name": "Destroy Path",
+        "type": "movement",
+        "description": "Break through all obstacles to move freely.",
+        "damage_multiplier": 1.2,
+        "cooldown": 3.0,
+        "range": 170,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "aura": {
+        "name": "Entropy Aura",
+        "type": "aura",
+        "description": "Gradually destroy everything in area.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 32
+        }
+      },
+      "synergy": {
+        "name": "Chain Destruction",
+        "type": "synergy",
+        "description": "Destruction spreads from target to nearby enemies.",
+        "damage_multiplier": 1.9,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "affliction": {
+        "name": "Decay",
+        "type": "affliction",
+        "description": "Cause gradual breakdown of enemy integrity.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 49
+        }
+      },
+      "summoning": {
+        "name": "Destroyer",
+        "type": "summoning",
+        "description": "Summon entity that exists only to destroy.",
+        "damage_multiplier": 1.8,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 74
+        }
+      },
+      "transformation": {
+        "name": "Destroyer Form",
+        "type": "transformation",
+        "description": "Become living destruction that unmakes everything.",
+        "damage_multiplier": 2.4,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 79
+        }
+      },
+      "ultimate": {
+        "name": "Apocalypse",
+        "type": "ultimate",
+        "description": "End everything in massive area of destruction.",
+        "damage_multiplier": 5.0,
+        "cooldown": 10.0,
+        "range": 310,
+        "cost": {
+          "mana": 145
+        }
+      }
+    }
+  },
+  "forge": {
+    "name": "Forge",
+    "description": "Master of crafting",
+    "attributes": [
+      "strength",
+      "intelligence",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Repair",
+        "type": "swift",
+        "description": "Rapidly mend equipment and armor.",
+        "damage_multiplier": 1.3,
+        "cooldown": 1.0,
+        "range": 140,
+        "cost": {
+          "mana": 22
+        }
+      },
+      "strong": {
+        "name": "Master Craft",
+        "type": "strong",
+        "description": "Create powerful weapon or armor instantly.",
+        "damage_multiplier": 2.3,
+        "cooldown": 5.0,
+        "range": 160,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Harden",
+        "type": "defensive",
+        "description": "Forge-strengthen armor for massive protection.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 130,
+        "cost": {
+          "mana": 37
+        }
+      },
+      "movement": {
+        "name": "Forge Step",
+        "type": "movement",
+        "description": "Move through heat and fire without harm.",
+        "damage_multiplier": 0.8,
+        "cooldown": 3.0,
+        "range": 170,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "aura": {
+        "name": "Forge Aura",
+        "type": "aura",
+        "description": "Continuously improve ally equipment quality.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 175,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Reforge",
+        "type": "synergy",
+        "description": "Improve existing items to higher quality.",
+        "damage_multiplier": 1.6,
+        "cooldown": 4.0,
+        "range": 150,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Brittle",
+        "type": "affliction",
+        "description": "Make enemy equipment fragile and prone to breaking.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Forge Guardian",
+        "type": "summoning",
+        "description": "Summon metallic construct with enhanced armor.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 66
+        }
+      },
+      "transformation": {
+        "name": "Master Smith",
+        "type": "transformation",
+        "description": "Become legendary craftsman with perfect creations.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 72
+        }
+      },
+      "ultimate": {
+        "name": "Legendary Forge",
+        "type": "ultimate",
+        "description": "Create mythical items of incredible power.",
+        "damage_multiplier": 4.2,
+        "cooldown": 12.0,
+        "range": 200,
+        "cost": {
+          "mana": 140
+        }
+      }
+    }
+  },
+  "heat": {
+    "name": "Heat",
+    "description": "Intense thermal energy",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Heat Wave",
+        "type": "swift",
+        "description": "Quick blast of searing heat.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 200,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Melt",
+        "type": "strong",
+        "description": "Intense heat that melts armor and flesh.",
+        "damage_multiplier": 2.7,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 49
+        }
+      },
+      "defensive": {
+        "name": "Heat Shimmer",
+        "type": "defensive",
+        "description": "Distort vision with heat making you harder to hit.",
+        "damage_multiplier": 0.4,
+        "cooldown": 2.5,
+        "range": 130,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "movement": {
+        "name": "Thermal Rise",
+        "type": "movement",
+        "description": "Ride heat currents to move swiftly upward.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 180,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "aura": {
+        "name": "Scorching Aura",
+        "type": "aura",
+        "description": "Radiate intense heat damaging nearby enemies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 5.0,
+        "range": 170,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "synergy": {
+        "name": "Superheat",
+        "type": "synergy",
+        "description": "Amplify heat effects to extreme temperatures.",
+        "damage_multiplier": 1.8,
+        "cooldown": 3.0,
+        "range": 190,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "affliction": {
+        "name": "Heatstroke",
+        "type": "affliction",
+        "description": "Cause enemy to suffer from extreme heat exposure.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Heat Elemental",
+        "type": "summoning",
+        "description": "Summon being of pure thermal energy.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 155,
+        "cost": {
+          "mana": 68
+        }
+      },
+      "transformation": {
+        "name": "Heat Body",
+        "type": "transformation",
+        "description": "Become living heat with extreme temperature.",
+        "damage_multiplier": 2.2,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 74
+        }
+      },
+      "ultimate": {
+        "name": "Thermal Maximum",
+        "type": "ultimate",
+        "description": "Release maximum possible heat incinerating all.",
+        "damage_multiplier": 4.6,
+        "cooldown": 10.0,
+        "range": 290,
+        "cost": {
+          "mana": 130
+        }
+      }
+    }
+  },
+  "gust": {
+    "name": "Gust",
+    "description": "Sudden wind bursts",
+    "attributes": [
+      "agility",
+      "intelligence",
+      "spirit"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Wind Gust",
+        "type": "swift",
+        "description": "Quick burst of pushing wind.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 210,
+        "cost": {
+          "stamina": 22
+        }
+      },
+      "strong": {
+        "name": "Hurricane Gust",
+        "type": "strong",
+        "description": "Massive wind that throws enemies around.",
+        "damage_multiplier": 2.5,
+        "cooldown": 4.0,
+        "range": 240,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Deflecting Gust",
+        "type": "defensive",
+        "description": "Wind burst that deflects projectiles.",
+        "damage_multiplier": 0.4,
+        "cooldown": 2.5,
+        "range": 150,
+        "cost": {
+          "stamina": 26
+        }
+      },
+      "movement": {
+        "name": "Gust Leap",
+        "type": "movement",
+        "description": "Wind carries you rapidly across distance.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 210,
+        "cost": {
+          "stamina": 24
+        }
+      },
+      "aura": {
+        "name": "Gusting Aura",
+        "type": "aura",
+        "description": "Constant wind makes enemies miss attacks.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 195,
+        "cost": {
+          "mana": 26
+        }
+      },
+      "synergy": {
+        "name": "Windstorm",
+        "type": "synergy",
+        "description": "Combine gusts into powerful storm.",
+        "damage_multiplier": 1.6,
+        "cooldown": 3.0,
+        "range": 200,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "affliction": {
+        "name": "Breathless",
+        "type": "affliction",
+        "description": "Steal air from enemy lungs with wind.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Gust Spirit",
+        "type": "summoning",
+        "description": "Summon wind entity that pushes enemies.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 165,
+        "cost": {
+          "mana": 62
+        }
+      },
+      "transformation": {
+        "name": "Wind Form",
+        "type": "transformation",
+        "description": "Become gust of wind with extreme mobility.",
+        "damage_multiplier": 1.9,
+        "cooldown": 7.0,
+        "range": 175,
+        "cost": {
+          "stamina": 58
+        }
+      },
+      "ultimate": {
+        "name": "Mega Gust",
+        "type": "ultimate",
+        "description": "Release hurricane-force wind clearing battlefield.",
+        "damage_multiplier": 4.3,
+        "cooldown": 10.0,
+        "range": 310,
+        "cost": {
+          "stamina": 105
+        }
+      }
+    }
+  },
+  "rain": {
+    "name": "Rain",
+    "description": "Falling water from sky",
+    "attributes": [
+      "intelligence",
+      "spirit",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Rain Drop",
+        "type": "swift",
+        "description": "Single heavy drop strikes like hammer.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 220,
+        "cost": {
+          "mana": 19
+        }
+      },
+      "strong": {
+        "name": "Torrential Rain",
+        "type": "strong",
+        "description": "Massive downpour that floods area.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 260,
+        "cost": {
+          "mana": 47
+        }
+      },
+      "defensive": {
+        "name": "Rain Curtain",
+        "type": "defensive",
+        "description": "Wall of rain that blocks and obscures.",
+        "damage_multiplier": 0.4,
+        "cooldown": 3.0,
+        "range": 145,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "movement": {
+        "name": "Rain Walk",
+        "type": "movement",
+        "description": "Move as rain falling naturally.",
+        "damage_multiplier": 0.6,
+        "cooldown": 3.0,
+        "range": 190,
+        "cost": {
+          "mana": 27
+        }
+      },
+      "aura": {
+        "name": "Rain Aura",
+        "type": "aura",
+        "description": "Constant rain heals allies and slows enemies.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 195,
+        "cost": {
+          "mana": 27
+        }
+      },
+      "synergy": {
+        "name": "Acid Rain",
+        "type": "synergy",
+        "description": "Rain becomes corrosive damaging over time.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 210,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Soaked",
+        "type": "affliction",
+        "description": "Drench enemy making them vulnerable to cold.",
+        "damage_multiplier": 1.2,
+        "cooldown": 3.0,
+        "range": 200,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "summoning": {
+        "name": "Rain Spirit",
+        "type": "summoning",
+        "description": "Summon water spirit from falling rain.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 64
+        }
+      },
+      "transformation": {
+        "name": "Rain Cloud",
+        "type": "transformation",
+        "description": "Become storm cloud raining constantly.",
+        "damage_multiplier": 2.0,
+        "cooldown": 7.0,
+        "range": 170,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "ultimate": {
+        "name": "Deluge",
+        "type": "ultimate",
+        "description": "Biblical flood that drowns everything.",
+        "damage_multiplier": 4.4,
+        "cooldown": 10.0,
+        "range": 320,
+        "cost": {
+          "mana": 128
+        }
+      }
+    }
+  },
+  "stone": {
+    "name": "Stone",
+    "description": "Solid as bedrock",
+    "attributes": [
+      "strength",
+      "endurance",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Stone Fist",
+        "type": "swift",
+        "description": "Quick stone-hard punch.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 110,
+        "cost": {
+          "stamina": 15
+        }
+      },
+      "strong": {
+        "name": "Boulder Smash",
+        "type": "strong",
+        "description": "Massive stone impact crushing enemies.",
+        "damage_multiplier": 2.5,
+        "cooldown": 4.0,
+        "range": 130,
+        "cost": {
+          "stamina": 40
+        }
+      },
+      "defensive": {
+        "name": "Stone Wall",
+        "type": "defensive",
+        "description": "Impenetrable barrier of solid rock.",
+        "damage_multiplier": 0.3,
+        "cooldown": 3.0,
+        "range": 120,
+        "cost": {
+          "stamina": 32
+        }
+      },
+      "movement": {
+        "name": "Stone Glide",
+        "type": "movement",
+        "description": "Move through stone and rock freely.",
+        "damage_multiplier": 0.9,
+        "cooldown": 3.0,
+        "range": 160,
+        "cost": {
+          "stamina": 26
+        }
+      },
+      "aura": {
+        "name": "Stone Aura",
+        "type": "aura",
+        "description": "Increase ally durability like stone.",
+        "damage_multiplier": 1.1,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 24
+        }
+      },
+      "synergy": {
+        "name": "Petrify",
+        "type": "synergy",
+        "description": "Turn target completely to stone temporarily.",
+        "damage_multiplier": 1.8,
+        "cooldown": 4.0,
+        "range": 160,
+        "cost": {
+          "mana": 42
+        }
+      },
+      "affliction": {
+        "name": "Stone Curse",
+        "type": "affliction",
+        "description": "Gradually turn enemy to stone.",
+        "damage_multiplier": 1.2,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "stamina": 38
+        }
+      },
+      "summoning": {
+        "name": "Stone Golem",
+        "type": "summoning",
+        "description": "Summon massive rock creature.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 140,
+        "cost": {
+          "mana": 60
+        }
+      },
+      "transformation": {
+        "name": "Living Stone",
+        "type": "transformation",
+        "description": "Become animated stone with extreme durability.",
+        "damage_multiplier": 1.9,
+        "cooldown": 8.0,
+        "range": 130,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "ultimate": {
+        "name": "Mountain Crusher",
+        "type": "ultimate",
+        "description": "Strike with force of entire mountain.",
+        "damage_multiplier": 4.5,
+        "cooldown": 10.0,
+        "range": 220,
+        "cost": {
+          "stamina": 115
+        }
+      }
+    }
+  },
+  "cunning": {
+    "name": "Cunning",
+    "description": "Clever and deceptive",
+    "attributes": [
+      "intelligence",
+      "perception",
+      "agility"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Trick",
+        "type": "swift",
+        "description": "Fast deceptive maneuver.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 170,
+        "cost": {
+          "stamina": 15
+        }
+      },
+      "strong": {
+        "name": "Master Plan",
+        "type": "strong",
+        "description": "Execute perfect strategy for massive damage.",
+        "damage_multiplier": 2.4,
+        "cooldown": 5.0,
+        "range": 200,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Clever Defense",
+        "type": "defensive",
+        "description": "Outwit attacker making them miss.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "stamina": 22
+        }
+      },
+      "movement": {
+        "name": "Tactical Retreat",
+        "type": "movement",
+        "description": "Strategic repositioning to better ground.",
+        "damage_multiplier": 0.8,
+        "cooldown": 2.5,
+        "range": 190,
+        "cost": {
+          "stamina": 24
+        }
+      },
+      "aura": {
+        "name": "Cunning Aura",
+        "type": "aura",
+        "description": "Increase ally intelligence and perception.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "synergy": {
+        "name": "Exploit Weakness",
+        "type": "synergy",
+        "description": "Find and exploit enemy vulnerabilities.",
+        "damage_multiplier": 1.9,
+        "cooldown": 4.0,
+        "range": 170,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Deceive",
+        "type": "affliction",
+        "description": "Confuse enemy making them unreliable.",
+        "damage_multiplier": 1.3,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "summoning": {
+        "name": "Illusory Ally",
+        "type": "summoning",
+        "description": "Create convincing fake companion.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 58
+        }
+      },
+      "transformation": {
+        "name": "Master Tactician",
+        "type": "transformation",
+        "description": "Become brilliant strategist with perfect plans.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 70
+        }
+      },
+      "ultimate": {
+        "name": "Grand Strategy",
+        "type": "ultimate",
+        "description": "Execute flawless plan defeating all enemies.",
+        "damage_multiplier": 4.2,
+        "cooldown": 10.0,
+        "range": 250,
+        "cost": {
+          "mana": 125
+        }
+      }
+    }
+  },
+  "insight": {
+    "name": "Insight",
+    "description": "See the truth",
+    "attributes": [
+      "perception",
+      "intelligence",
+      "willpower"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Read",
+        "type": "swift",
+        "description": "Instantly understand enemy intentions.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 200,
+        "cost": {
+          "mana": 21
+        }
+      },
+      "strong": {
+        "name": "Deep Insight",
+        "type": "strong",
+        "description": "Perfect understanding grants massive advantage.",
+        "damage_multiplier": 2.3,
+        "cooldown": 4.0,
+        "range": 220,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "defensive": {
+        "name": "Foresight",
+        "type": "defensive",
+        "description": "See attacks coming before they happen.",
+        "damage_multiplier": 0.4,
+        "cooldown": 3.0,
+        "range": 150,
+        "cost": {
+          "mana": 36
+        }
+      },
+      "movement": {
+        "name": "Path Insight",
+        "type": "movement",
+        "description": "See optimal route through any terrain.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 180,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "aura": {
+        "name": "Insight Aura",
+        "type": "aura",
+        "description": "Share vision and understanding with allies.",
+        "damage_multiplier": 1.2,
+        "cooldown": 5.0,
+        "range": 190,
+        "cost": {
+          "mana": 30
+        }
+      },
+      "synergy": {
+        "name": "Perfect Timing",
+        "type": "synergy",
+        "description": "Know exactly when to strike for critical.",
+        "damage_multiplier": 1.8,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Reveal Weakness",
+        "type": "affliction",
+        "description": "Expose all enemy flaws and vulnerabilities.",
+        "damage_multiplier": 1.5,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Oracle Spirit",
+        "type": "summoning",
+        "description": "Summon seer that predicts enemy moves.",
+        "damage_multiplier": 1.4,
+        "cooldown": 6.0,
+        "range": 160,
+        "cost": {
+          "mana": 64
+        }
+      },
+      "transformation": {
+        "name": "All-Seeing",
+        "type": "transformation",
+        "description": "Gain perfect perception of everything.",
+        "damage_multiplier": 1.9,
+        "cooldown": 8.0,
+        "range": 170,
+        "cost": {
+          "mana": 72
+        }
+      },
+      "ultimate": {
+        "name": "Omniscience",
+        "type": "ultimate",
+        "description": "Know everything about all enemies and battlefield.",
+        "damage_multiplier": 4.0,
+        "cooldown": 10.0,
+        "range": 280,
+        "cost": {
+          "mana": 135
+        }
+      }
+    }
+  },
+  "cold": {
+    "name": "Cold",
+    "description": "Absolute zero",
+    "attributes": [
+      "intelligence",
+      "willpower",
+      "endurance"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Chill Touch",
+        "type": "swift",
+        "description": "Quick freezing attack.",
+        "damage_multiplier": 1.5,
+        "cooldown": 1.0,
+        "range": 200,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Deep Freeze",
+        "type": "strong",
+        "description": "Freeze solid dealing massive damage.",
+        "damage_multiplier": 2.6,
+        "cooldown": 4.0,
+        "range": 240,
+        "cost": {
+          "mana": 48
+        }
+      },
+      "defensive": {
+        "name": "Cold Shield",
+        "type": "defensive",
+        "description": "Barrier of absolute cold.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 140,
+        "cost": {
+          "mana": 34
+        }
+      },
+      "movement": {
+        "name": "Ice Slide",
+        "type": "movement",
+        "description": "Glide on ice path you create.",
+        "damage_multiplier": 0.8,
+        "cooldown": 3.0,
+        "range": 190,
+        "cost": {
+          "mana": 29
+        }
+      },
+      "aura": {
+        "name": "Cold Aura",
+        "type": "aura",
+        "description": "Freeze enemies that get too close.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 180,
+        "cost": {
+          "mana": 28
+        }
+      },
+      "synergy": {
+        "name": "Freeze Solid",
+        "type": "synergy",
+        "description": "Complete freezing immobilizes target.",
+        "damage_multiplier": 1.9,
+        "cooldown": 4.0,
+        "range": 200,
+        "cost": {
+          "mana": 40
+        }
+      },
+      "affliction": {
+        "name": "Hypothermia",
+        "type": "affliction",
+        "description": "Deadly cold saps enemy strength over time.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 210,
+        "cost": {
+          "mana": 46
+        }
+      },
+      "summoning": {
+        "name": "Ice Construct",
+        "type": "summoning",
+        "description": "Summon frozen creature immune to cold.",
+        "damage_multiplier": 1.6,
+        "cooldown": 6.0,
+        "range": 150,
+        "cost": {
+          "mana": 66
+        }
+      },
+      "transformation": {
+        "name": "Ice Form",
+        "type": "transformation",
+        "description": "Become pure ice with freezing presence.",
+        "damage_multiplier": 2.1,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 74
+        }
+      },
+      "ultimate": {
+        "name": "Absolute Zero",
+        "type": "ultimate",
+        "description": "Reduce temperature to absolute minimum freezing all.",
+        "damage_multiplier": 4.5,
+        "cooldown": 10.0,
+        "range": 300,
+        "cost": {
+          "mana": 130
+        }
+      }
+    }
+  },
+  "growth": {
+    "name": "Growth",
+    "description": "Expand and evolve",
+    "attributes": [
+      "spirit",
+      "endurance",
+      "intelligence"
+    ],
+    "skills": {
+      "swift": {
+        "name": "Quick Growth",
+        "type": "swift",
+        "description": "Rapidly expand vines or plants.",
+        "damage_multiplier": 1.4,
+        "cooldown": 1.0,
+        "range": 170,
+        "cost": {
+          "mana": 20
+        }
+      },
+      "strong": {
+        "name": "Overgrowth",
+        "type": "strong",
+        "description": "Massive plant growth engulfs enemies.",
+        "damage_multiplier": 2.5,
+        "cooldown": 4.0,
+        "range": 230,
+        "cost": {
+          "mana": 47
+        }
+      },
+      "defensive": {
+        "name": "Bark Shield",
+        "type": "defensive",
+        "description": "Grow protective bark layer.",
+        "damage_multiplier": 0.5,
+        "cooldown": 3.0,
+        "range": 130,
+        "cost": {
+          "mana": 35
+        }
+      },
+      "movement": {
+        "name": "Vine Swing",
+        "type": "movement",
+        "description": "Use growing vines to move swiftly.",
+        "damage_multiplier": 0.7,
+        "cooldown": 2.5,
+        "range": 190,
+        "cost": {
+          "mana": 27
+        }
+      },
+      "aura": {
+        "name": "Growth Aura",
+        "type": "aura",
+        "description": "Allies grow stronger and heal faster.",
+        "damage_multiplier": 1.3,
+        "cooldown": 5.0,
+        "range": 185,
+        "cost": {
+          "mana": 29
+        }
+      },
+      "synergy": {
+        "name": "Accelerate",
+        "type": "synergy",
+        "description": "Speed up all growth effects dramatically.",
+        "damage_multiplier": 1.7,
+        "cooldown": 4.0,
+        "range": 180,
+        "cost": {
+          "mana": 38
+        }
+      },
+      "affliction": {
+        "name": "Parasitic Growth",
+        "type": "affliction",
+        "description": "Plants grow on enemy draining them.",
+        "damage_multiplier": 1.4,
+        "cooldown": 4.0,
+        "range": 190,
+        "cost": {
+          "mana": 44
+        }
+      },
+      "summoning": {
+        "name": "Plant Guardian",
+        "type": "summoning",
+        "description": "Summon massive plant creature.",
+        "damage_multiplier": 1.5,
+        "cooldown": 6.0,
+        "range": 155,
+        "cost": {
+          "mana": 65
+        }
+      },
+      "transformation": {
+        "name": "Ever-Growing",
+        "type": "transformation",
+        "description": "Constantly grow larger and stronger.",
+        "damage_multiplier": 2.0,
+        "cooldown": 8.0,
+        "range": 160,
+        "cost": {
+          "mana": 71
+        }
+      },
+      "ultimate": {
+        "name": "Infinite Growth",
+        "type": "ultimate",
+        "description": "Plants grow endlessly covering entire battlefield.",
+        "damage_multiplier": 4.3,
+        "cooldown": 10.0,
+        "range": 310,
+        "cost": {
+          "mana": 127
+        }
+      }
+    }
+  }
+}

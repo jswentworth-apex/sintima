@@ -1,0 +1,728 @@
+SINTIMA ASPECTS SUMMARY
+================================================================================
+
+PART 1 (10 aspects)
+--------------------------------------------------------------------------------
+
+SWORD
+  Description: Master of the blade
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+SHIELD
+  Description: Ultimate defender and protector
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+AXE
+  Description: Brutal cleaving power
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+HAMMER
+  Description: Crushing force
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+DAGGER
+  Description: Strike from shadows
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+BOW
+  Description: Master archer
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+STAFF
+  Description: Arcane mastery
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+CLUB
+  Description: Brutal simplicity
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+ARMOR
+  Description: Living protection
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+STEEL
+  Description: Unbreakable metal
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+================================================================================
+
+PART 2 (10 aspects)
+--------------------------------------------------------------------------------
+
+FIRE
+  Description: Channel flames of destruction
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+ICE
+  Description: Freeze enemies in place
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+LIGHTNING
+  Description: Strike with electric fury
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+WATER
+  Description: Control the flow
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+EARTH
+  Description: Command stone and soil
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+WIND
+  Description: Control air currents
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+VOID
+  Description: Embrace the emptiness
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+ENERGY
+  Description: Pure force manipulation
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+SHADOW
+  Description: Master of darkness
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+SMOKE
+  Description: Obscure and choke
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+================================================================================
+
+PART 3 (10 aspects)
+--------------------------------------------------------------------------------
+
+TIME
+  Description: Manipulate temporal flow
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+SPACE
+  Description: Warp reality itself
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+CHAOS
+  Description: Embrace unpredictability
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+CONTROL
+  Description: Dominate and command
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+MIND
+  Description: Psychic mastery
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+MAGIC
+  Description: Pure arcane power
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+BLOOD
+  Description: Life force manipulation
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+DEATH
+  Description: Command the end
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+LIFE
+  Description: Channel vital energy
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+NATURE
+  Description: Harness natural forces
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+================================================================================
+
+PART 4 (10 aspects)
+--------------------------------------------------------------------------------
+
+DRAGON
+  Description: Ancient draconic power
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+PHOENIX
+  Description: Eternal rebirth
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+REFLECTION
+  Description: Mirror and duplicate
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+STARS
+  Description: Celestial power
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+DISTANCE
+  Description: Control space between
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+DISEASE
+  Description: Plague and pestilence
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+RAGE
+  Description: Uncontrolled fury
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+SPEED
+  Description: Ultimate velocity
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+POWER
+  Description: Raw overwhelming strength
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+CREATION
+  Description: Forge reality itself
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+================================================================================
+
+PART 5 (10 aspects)
+--------------------------------------------------------------------------------
+
+DESTRUCTION
+  Description: Unmake all things
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+FORGE
+  Description: Master of crafting
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+HEAT
+  Description: Intense thermal energy
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+GUST
+  Description: Sudden wind bursts
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+RAIN
+  Description: Falling water from sky
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+STONE
+  Description: Solid as bedrock
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+CUNNING
+  Description: Clever and deceptive
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+INSIGHT
+  Description: See the truth
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+COLD
+  Description: Absolute zero
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+GROWTH
+  Description: Expand and evolve
+  Skills: 10
+    - swift
+    - strong
+    - defensive
+    - movement
+    - aura
+    - synergy
+    - affliction
+    - summoning
+    - transformation
+    - ultimate
+
+================================================================================
+
